@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large / raw geodata (keep on OneDrive, not in git)
+*.tif
+*.tiff
+*.he5
+*.SAFE/
+*.zip
+*.rar
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

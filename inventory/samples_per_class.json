@@ -1,0 +1,312 @@
+{
+ "Hanoi_20251113": {
+  "3": {
+   "n_train": 42,
+   "n_test": 18,
+   "ha_train": 408.5,
+   "ha_test": 162.4,
+   "med_dist_test_to_train_m": 1506.0,
+   "pct_test_within_250m": 0.0
+  },
+  "4": {
+   "n_train": 4,
+   "n_test": 1,
+   "ha_train": 80.3,
+   "ha_test": 23.5,
+   "med_dist_test_to_train_m": 7166.0,
+   "pct_test_within_250m": 0.0
+  },
+  "5": {
+   "n_train": 13,
+   "n_test": 6,
+   "ha_train": 119.5,
+   "ha_test": 34.7,
+   "med_dist_test_to_train_m": 1519.0,
+   "pct_test_within_250m": 0.0
+  },
+  "6": {
+   "n_train": 10,
+   "n_test": 5,
+   "ha_train": 120.1,
+   "ha_test": 64.9,
+   "med_dist_test_to_train_m": 1167.0,
+   "pct_test_within_250m": 0.0
+  },
+  "8": {
+   "n_train": 15,
+   "n_test": 7,
+   "ha_train": 265.4,
+   "ha_test": 131.7,
+   "med_dist_test_to_train_m": 2417.0,
+   "pct_test_within_250m": 0.0
+  },
+  "102": {
+   "n_train": 16,
+   "n_test": 7,
+   "ha_train": 101.7,
+   "ha_test": 60.0,
+   "med_dist_test_to_train_m": 2139.0,
+   "pct_test_within_250m": 0.0
+  },
+  "104": {
+   "n_train": 10,
+   "n_test": 5,
+   "ha_train": 106.6,
+   "ha_test": 50.3,
+   "med_dist_test_to_train_m": 10721.0,
+   "pct_test_within_250m": 0.0
+  },
+  "105": {
+   "n_train": 46,
+   "n_test": 19,
+   "ha_train": 51.2,
+   "ha_test": 23.0,
+   "med_dist_test_to_train_m": 448.0,
+   "pct_test_within_250m": 21.0
+  },
+  "106": {
+   "n_train": 12,
+   "n_test": 5,
+   "ha_train": 124.9,
+   "ha_test": 56.6,
+   "med_dist_test_to_train_m": 1900.0,
+   "pct_test_within_250m": 0.0
+  },
+  "107": {
+   "n_train": 14,
+   "n_test": 6,
+   "ha_train": 524.3,
+   "ha_test": 145.5,
+   "med_dist_test_to_train_m": 1672.0,
+   "pct_test_within_250m": 0.0
+  }
+ },
+ "HCMC_20250319": {
+  "1": {
+   "n_train": 9,
+   "n_test": 4,
+   "ha_train": 77.0,
+   "ha_test": 39.8,
+   "med_dist_test_to_train_m": 549.0,
+   "pct_test_within_250m": 25.0
+  },
+  "2": {
+   "n_train": 12,
+   "n_test": 5,
+   "ha_train": 186.2,
+   "ha_test": 49.7,
+   "med_dist_test_to_train_m": 781.0,
+   "pct_test_within_250m": 20.0
+  },
+  "3": {
+   "n_train": 25,
+   "n_test": 11,
+   "ha_train": 263.0,
+   "ha_test": 156.3,
+   "med_dist_test_to_train_m": 2186.0,
+   "pct_test_within_250m": 0.0
+  },
+  "4": {
+   "n_train": 6,
+   "n_test": 3,
+   "ha_train": 122.4,
+   "ha_test": 21.3,
+   "med_dist_test_to_train_m": 2824.0,
+   "pct_test_within_250m": 0.0
+  },
+  "5": {
+   "n_train": 9,
+   "n_test": 4,
+   "ha_train": 126.3,
+   "ha_test": 71.0,
+   "med_dist_test_to_train_m": 640.0,
+   "pct_test_within_250m": 0.0
+  },
+  "6": {
+   "n_train": 17,
+   "n_test": 7,
+   "ha_train": 313.8,
+   "ha_test": 107.9,
+   "med_dist_test_to_train_m": 3100.0,
+   "pct_test_within_250m": 0.0
+  },
+  "8": {
+   "n_train": 8,
+   "n_test": 3,
+   "ha_train": 225.6,
+   "ha_test": 64.5,
+   "med_dist_test_to_train_m": 3206.0,
+   "pct_test_within_250m": 0.0
+  },
+  "9": {
+   "n_train": 6,
+   "n_test": 3,
+   "ha_train": 218.8,
+   "ha_test": 40.4,
+   "med_dist_test_to_train_m": 10234.0,
+   "pct_test_within_250m": 0.0
+  },
+  "101": {
+   "n_train": 10,
+   "n_test": 4,
+   "ha_train": 180.2,
+   "ha_test": 106.0,
+   "med_dist_test_to_train_m": 929.0,
+   "pct_test_within_250m": 25.0
+  },
+  "102": {
+   "n_train": 6,
+   "n_test": 3,
+   "ha_train": 145.3,
+   "ha_test": 69.9,
+   "med_dist_test_to_train_m": 2688.0,
+   "pct_test_within_250m": 0.0
+  },
+  "104": {
+   "n_train": 9,
+   "n_test": 4,
+   "ha_train": 147.8,
+   "ha_test": 82.6,
+   "med_dist_test_to_train_m": 919.0,
+   "pct_test_within_250m": 25.0
+  },
+  "105": {
+   "n_train": 3,
+   "n_test": 2,
+   "ha_train": 29.9,
+   "ha_test": 29.5,
+   "med_dist_test_to_train_m": 6026.0,
+   "pct_test_within_250m": 0.0
+  },
+  "106": {
+   "n_train": 8,
+   "n_test": 4,
+   "ha_train": 211.3,
+   "ha_test": 96.8,
+   "med_dist_test_to_train_m": 1620.0,
+   "pct_test_within_250m": 0.0
+  },
+  "107": {
+   "n_train": 7,
+   "n_test": 3,
+   "ha_train": 344.6,
+   "ha_test": 239.3,
+   "med_dist_test_to_train_m": 888.0,
+   "pct_test_within_250m": 0.0
+  }
+ },
+ "HCMC_20240416": {
+  "1": {
+   "n_train": 9,
+   "n_test": 4,
+   "ha_train": 81.6,
+   "ha_test": 35.3,
+   "med_dist_test_to_train_m": 1337.0,
+   "pct_test_within_250m": 25.0
+  },
+  "2": {
+   "n_train": 12,
+   "n_test": 5,
+   "ha_train": 178.5,
+   "ha_test": 57.5,
+   "med_dist_test_to_train_m": 618.0,
+   "pct_test_within_250m": 0.0
+  },
+  "3": {
+   "n_train": 25,
+   "n_test": 11,
+   "ha_train": 282.2,
+   "ha_test": 137.1,
+   "med_dist_test_to_train_m": 2186.0,
+   "pct_test_within_250m": 0.0
+  },
+  "4": {
+   "n_train": 6,
+   "n_test": 3,
+   "ha_train": 116.6,
+   "ha_test": 27.1,
+   "med_dist_test_to_train_m": 2824.0,
+   "pct_test_within_250m": 0.0
+  },
+  "5": {
+   "n_train": 9,
+   "n_test": 4,
+   "ha_train": 152.0,
+   "ha_test": 45.3,
+   "med_dist_test_to_train_m": 1952.0,
+   "pct_test_within_250m": 0.0
+  },
+  "6": {
+   "n_train": 17,
+   "n_test": 7,
+   "ha_train": 340.5,
+   "ha_test": 81.2,
+   "med_dist_test_to_train_m": 3094.0,
+   "pct_test_within_250m": 0.0
+  },
+  "8": {
+   "n_train": 8,
+   "n_test": 3,
+   "ha_train": 224.2,
+   "ha_test": 65.9,
+   "med_dist_test_to_train_m": 2724.0,
+   "pct_test_within_250m": 0.0
+  },
+  "9": {
+   "n_train": 6,
+   "n_test": 3,
+   "ha_train": 116.4,
+   "ha_test": 142.8,
+   "med_dist_test_to_train_m": 4606.0,
+   "pct_test_within_250m": 0.0
+  },
+  "101": {
+   "n_train": 10,
+   "n_test": 4,
+   "ha_train": 186.9,
+   "ha_test": 99.3,
+   "med_dist_test_to_train_m": 4051.0,
+   "pct_test_within_250m": 0.0
+  },
+  "102": {
+   "n_train": 6,
+   "n_test": 3,
+   "ha_train": 171.4,
+   "ha_test": 32.8,
+   "med_dist_test_to_train_m": 2679.0,
+   "pct_test_within_250m": 0.0
+  },
+  "104": {
+   "n_train": 10,
+   "n_test": 4,
+   "ha_train": 195.2,
+   "ha_test": 58.4,
+   "med_dist_test_to_train_m": 1271.0,
+   "pct_test_within_250m": 25.0
+  },
+  "105": {
+   "n_train": 4,
+   "n_test": 1,
+   "ha_train": 51.7,
+   "ha_test": 7.8,
+   "med_dist_test_to_train_m": 268.0,
+   "pct_test_within_250m": 0.0
+  },
+  "106": {
+   "n_train": 10,
+   "n_test": 4,
+   "ha_train": 99.2,
+   "ha_test": 51.2,
+   "med_dist_test_to_train_m": 2050.0,
+   "pct_test_within_250m": 0.0
+  },
+  "107": {
+   "n_train": 7,
+   "n_test": 3,
+   "ha_train": 395.0,
+   "ha_test": 188.8,
+   "med_dist_test_to_train_m": 2572.0,
+   "pct_test_within_250m": 0.0
+  }
+ }
+}

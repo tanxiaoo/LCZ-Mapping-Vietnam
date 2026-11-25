@@ -1,0 +1,8449 @@
+{
+ "Hanoi": {
+  "rasters": [
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PCs/N_PCs/N_PCs_20251113_30m.tif",
+    "size_mb": 41.3,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 8,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": -1.3319042921066284,
+    "max": 10.198772430419922,
+    "mean": 0.0
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PCs/PCs_20251113_30m.tif",
+    "size_mb": 58.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 10,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": -1.3319042921066284,
+    "max": 10.198772430419922,
+    "mean": 0.0
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PCs/PCs_20251113_30m_Selected.tif",
+    "size_mb": 41.3,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 8,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": -1.3319042921066284,
+    "max": 10.198772430419922,
+    "mean": 0.0
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PCs/PCs_20251113_masked_30m.tif",
+    "size_mb": 58.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 10,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": NaN,
+    "max": NaN,
+    "mean": NaN
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/PR_pan_20250127_NotCor_5m.tif",
+    "size_mb": 209.1,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/PR_pan_20251113_NotCor_5m.tif",
+    "size_mb": 209.1,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/PR_rgbn_20250127_NotCor_30m.tif",
+    "size_mb": 23.2,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305380,
+     604200,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 0.588340163230896,
+    "mean": 0.0555
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/PR_rgbn_20251113_NotCor_30m.tif",
+    "size_mb": 23.2,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 0.9490348696708679,
+    "mean": 0.044
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/coregistered/PR_20250127_30m.tif",
+    "size_mb": 1388.0,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/coregistered/PR_20251113_30m.tif",
+    "size_mb": 1388.0,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/coregistered/PR_VNIR_20250127_30m.tif",
+    "size_mb": 383.3,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/coregistered/PR_VNIR_20251113_30m.tif",
+    "size_mb": 383.3,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/coregistered/PR_pan_20250127_5m.tif",
+    "size_mb": 209.1,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/coregistered/PR_pan_20251113_5m.tif",
+    "size_mb": 209.1,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/coregistered/PR_rgbn_20250127_30m.tif",
+    "size_mb": 23.2,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305380,
+     604200,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 0.5257635116577148,
+    "mean": 0.0556
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/PRISMA_outputs/coregistered/PR_rgbn_20251113_30m.tif",
+    "size_mb": 23.2,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 0.9177404046058655,
+    "mean": 0.044
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/January/S2_20240427_20m.tif",
+    "size_mb": 921.6,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/January/S2_20240427_20m_all_bands_clip.tif",
+    "size_mb": 117.7,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 9,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.023800000548362732,
+    "max": 1.8003000020980835,
+    "mean": 0.0716
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/January/S2_20240427_20m_clip.tif",
+    "size_mb": 52.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.023800000548362732,
+    "max": 1.8003000020980835,
+    "mean": 0.0716
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/January/S2_20240427_30m_all_bands_clip.tif",
+    "size_mb": 52.3,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 9,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305380,
+     604200,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.025951851159334183,
+    "max": 0.9222802519798279,
+    "mean": 0.0716
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/January/S2_20240427_30m_clip.tif",
+    "size_mb": 23.2,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305380,
+     604200,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.025951851159334183,
+    "max": 0.9222802519798279,
+    "mean": 0.0716
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/January/S2_20240427_5m_clip.tif",
+    "size_mb": 837.3,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/January/S2_20250112_20m.tif",
+    "size_mb": 921.6,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/January/S2_20250112_20m_all_bands_clip.tif",
+    "size_mb": 117.7,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 9,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.009399999864399433,
+    "max": 0.6597999930381775,
+    "mean": 0.0688
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/January/S2_20250112_20m_clip.tif",
+    "size_mb": 52.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.009399999864399433,
+    "max": 0.6597999930381775,
+    "mean": 0.0688
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/January/S2_20250112_30m_all_bands_clip.tif",
+    "size_mb": 52.3,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 9,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305380,
+     604200,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.011523457244038582,
+    "max": 0.5944135785102844,
+    "mean": 0.0688
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/November/S2_20251113_20m.tif",
+    "size_mb": 2073.5,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/November/S2_20251113_20m_all_bands_clip.tif",
+    "size_mb": 117.7,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 9,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 0.0027000000700354576,
+    "max": 1.2584999799728394,
+    "mean": 0.0548
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/November/S2_20251113_20m_clip.tif",
+    "size_mb": 52.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 0.0027000000700354576,
+    "max": 1.2584999799728394,
+    "mean": 0.0548
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/November/S2_20251113_30m_all_bands_clip.tif",
+    "size_mb": 52.3,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 9,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 0.0041530863381922245,
+    "max": 1.010679006576538,
+    "mean": 0.0548
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/November/S2_20251113_30m_clip.tif",
+    "size_mb": 23.2,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 0.0041530863381922245,
+    "max": 1.010679006576538,
+    "mean": 0.0548
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/S2_outputs/November/S2_20251113_5m_clip.tif",
+    "size_mb": 837.3,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_20m_revision_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.403
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_20m_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 61.8407
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_20m_run_2.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.1137
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_20m_run_3.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.9306
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_20m_run_4.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.9848
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_20m_run_5.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.0097
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_20m_run_6.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.303
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_20m_run_7.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 60.4772
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_20m_run_8.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.3076
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_medianfilter_20m_revision_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.2656
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_medianfilter_20m_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.5911
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_medianfilter_20m_run_2.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.8649
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_medianfilter_20m_run_3.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 64.4823
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_medianfilter_20m_run_4.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 64.5286
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_medianfilter_20m_run_5.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.5933
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_medianfilter_20m_run_6.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.8895
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_medianfilter_20m_run_7.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 61.1397
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20240427_medianfilter_20m_run_8.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.0656
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20250112_20m_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 60.2996
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20250112_medianfilter_20m_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 61.1505
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_20m_GBA_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.3548
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_20m_revision_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.6693
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_20m_revision_run_2.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 65.7778
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_20m_revision_run_3.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 64.504
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_20m_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.5497
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_20m_run_2.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.1229
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_20m_run_3.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 61.9094
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_20m_run_4.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 64.1122
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_medianfilter_20m_GBA_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 64.1831
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_medianfilter_20m_revision_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.4513
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_medianfilter_20m_revision_run_2.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 66.3034
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_medianfilter_20m_revision_run_3.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 65.2102
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_medianfilter_20m_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.2769
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_medianfilter_20m_run_2.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.8386
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_medianfilter_20m_run_3.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.741
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/S2/classified_Random Forest_20251113_medianfilter_20m_run_4.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 64.8461
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_30m_GBA_run_1.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 60.2395
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_30m_revision_run_1.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 60.8991
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_30m_revision_run_2.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.212
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_30m_revision_run_3.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.1322
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_30m_run_1.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 60.2365
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_30m_run_2.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 60.7565
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_30m_run_3.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 59.7731
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_30m_run_4.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 61.4435
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_medianfilter_30m_GBA_run_1.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 60.8714
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_medianfilter_30m_revision_run_1.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 61.3378
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_medianfilter_30m_revision_run_2.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.5432
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_medianfilter_30m_revision_run_3.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 62.5648
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_medianfilter_30m_run_1.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 60.7238
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_medianfilter_30m_run_2.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 61.144
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_medianfilter_30m_run_3.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 60.2834
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/classified_images/classified_RandomForest_20251113_medianfilter_30m_run_4.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 61.9202
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/20m/Building_Heights_20m_AV.tif",
+    "size_mb": 63.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 169.42330932617188,
+    "mean": 0.954
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/20m/Building_Surface_Fraction_20m_AV.tif",
+    "size_mb": 63.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1418
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/20m/Imperviousness_Surface_Fraction_20m_AV.tif",
+    "size_mb": 63.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.2237
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/20m/Sky_View_Factor_20m_AV.tif",
+    "size_mb": 31.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.04319348931312561,
+    "max": 1.0,
+    "mean": 0.948
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/20m/Tree_Canopy_Height_20m_AV.tif",
+    "size_mb": 63.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 38.5,
+    "mean": 5.9172
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/30m/Building_Heights_30m_AV.tif",
+    "size_mb": 28.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1845,
+    "height": 1904,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613167,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 163.49679565429688,
+    "mean": 0.9541
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/30m/Building_Surface_Fraction_30m_AV.tif",
+    "size_mb": 28.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1845,
+    "height": 1904,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613167,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1418
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/30m/Imperviousness_Surface_Fraction_30m_AV.tif",
+    "size_mb": 28.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1845,
+    "height": 1904,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613167,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.2237
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/30m/Sky_View_Factor_30m_AV.tif",
+    "size_mb": 14.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1845,
+    "height": 1904,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     557817,
+     2293807,
+     613167,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.10074535012245178,
+    "max": 1.0,
+    "mean": 0.9481
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/30m/Tree_Canopy_Height_30m_AV.tif",
+    "size_mb": 28.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1845,
+    "height": 1904,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613167,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 38.111111111111114,
+    "mean": 5.9168
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/3m/Building_Heights_3m_AV.tif",
+    "size_mb": 1356.8,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_AV/3m/Building_Surface_Fraction_3m_AV.tif",
+    "size_mb": 1356.8,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/20m/Building_Heights_20m_S.tif",
+    "size_mb": 31.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0056
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/20m/Building_Surface_Fraction_20m_S.tif",
+    "size_mb": 31.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1418
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/20m/Imperviousness_Surface_Fraction_20m_S.tif",
+    "size_mb": 31.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.2237
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/20m/Sky_View_Factor_20m_S.tif",
+    "size_mb": 31.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.9457
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/20m/Tree_Canopy_Height_20m_S.tif",
+    "size_mb": 31.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1537
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/30m/Building_Heights_30m_S.tif",
+    "size_mb": 14.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1845,
+    "height": 1904,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613167,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0058
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/30m/Building_Surface_Fraction_30m_S.tif",
+    "size_mb": 14.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1845,
+    "height": 1904,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613167,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1418
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/30m/Imperviousness_Surface_Fraction_30m_S.tif",
+    "size_mb": 14.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1845,
+    "height": 1904,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613167,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.2237
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/30m/Sky_View_Factor_30m_S.tif",
+    "size_mb": 14.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1845,
+    "height": 1904,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     557817,
+     2293807,
+     613167,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.9422
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/30m/Tree_Canopy_Height_30m_S.tif",
+    "size_mb": 14.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1845,
+    "height": 1904,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613167,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1553
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped/Building_Heights_20251113_30m.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1219,
+    "height": 1193,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567117,
+     2304217,
+     603687,
+     2340007
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0084
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped/Building_Surface_Fraction_20251113_30m.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1219,
+    "height": 1193,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567117,
+     2304217,
+     603687,
+     2340007
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1803
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped/Imperviousness_Surface_Fraction_20251113_30m.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1219,
+    "height": 1193,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567117,
+     2304217,
+     603687,
+     2340007
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.2954
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped/Sky_View_Factor_20251113_30m.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1219,
+    "height": 1193,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     567117,
+     2304217,
+     603687,
+     2340007
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.9261
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped/Tree_Canopy_Height_20251113_30m.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1219,
+    "height": 1193,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567117,
+     2304217,
+     603687,
+     2340007
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 0.7988338470458984,
+    "mean": 0.145
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped_S2/Building_Heights_20250127_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1829,
+    "height": 1790,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567657,
+     2305347,
+     604237,
+     2341147
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0082
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped_S2/Building_Heights_20251113_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1829,
+    "height": 1790,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567117,
+     2304207,
+     603697,
+     2340007
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0081
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped_S2/Building_Surface_Fraction_20250127_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1829,
+    "height": 1790,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567657,
+     2305347,
+     604237,
+     2341147
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1821
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped_S2/Building_Surface_Fraction_20251113_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1829,
+    "height": 1790,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567117,
+     2304207,
+     603697,
+     2340007
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1803
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped_S2/Imperviousness_Surface_Fraction_20250127_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1829,
+    "height": 1790,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567657,
+     2305347,
+     604237,
+     2341147
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.2991
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped_S2/Imperviousness_Surface_Fraction_20251113_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1829,
+    "height": 1790,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567117,
+     2304207,
+     603697,
+     2340007
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.2953
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped_S2/Sky_View_Factor_20250127_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1829,
+    "height": 1790,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     567657,
+     2305347,
+     604237,
+     2341147
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.9299
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped_S2/Sky_View_Factor_20251113_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1829,
+    "height": 1790,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     567117,
+     2304207,
+     603697,
+     2340007
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.9305
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped_S2/Tree_Canopy_Height_20250127_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1829,
+    "height": 1790,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567657,
+     2305347,
+     604237,
+     2341147
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 0.8181818127632141,
+    "mean": 0.1425
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/UCPs_S/clipped_S2/Tree_Canopy_Height_20251113_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1829,
+    "height": 1790,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     567117,
+     2304207,
+     603697,
+     2340007
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 0.8181818127632141,
+    "mean": 0.1436
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/testing_samples/testing_set_20250127_20m.tif",
+    "size_mb": 3.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.3652
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/testing_samples/testing_set_20251113_20m.tif",
+    "size_mb": 3.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.287
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/testing_samples/testing_set_20251113_30m.tif",
+    "size_mb": 1.5,
+    "crs": "EPSG:32633",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.2861
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/training_samples/training_set_20250127_20m.tif",
+    "size_mb": 3.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     567660,
+     2305360,
+     604220,
+     2341140
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.9075
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/training_samples/training_set_20251113_20m.tif",
+    "size_mb": 3.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.7736
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/training_samples/training_set_20251113_30m.tif",
+    "size_mb": 1.5,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.7739
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/Hanoi/LCZ_maps/classified_Random Forest_20251113_medianfilter_20m_Hanoi_S2.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1828,
+    "height": 1789,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304220,
+     603680,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 63.4513
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/Hanoi/LCZ_maps/classified_RandomForest_20251113_medianfilter_30m_Hanoi_PRISMA.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1218,
+    "height": 1192,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     567120,
+     2304240,
+     603660,
+     2340000
+    ],
+    "descriptions": [],
+    "min": 3.0,
+    "max": 107.0,
+    "mean": 61.3378
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/Hanoi/UCPs_AV_20m/Building_Heights_20m_AV.tif",
+    "size_mb": 63.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 169.42330932617188,
+    "mean": 0.954
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/Hanoi/UCPs_AV_20m/Building_Surface_Fraction_20m_AV.tif",
+    "size_mb": 63.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1418
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/Hanoi/UCPs_AV_20m/Imperviousness_Surface_Fraction_20m_AV.tif",
+    "size_mb": 63.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.2237
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/Hanoi/UCPs_AV_20m/Sky_View_Factor_20m_AV.tif",
+    "size_mb": 31.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.04319348931312561,
+    "max": 1.0,
+    "mean": 0.948
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/Hanoi/UCPs_AV_20m/Tree_Canopy_Height_20m_AV.tif",
+    "size_mb": 63.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2768,
+    "height": 2856,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     557817,
+     2293807,
+     613177,
+     2350927
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 38.5,
+    "mean": 5.9172
+   }
+  ],
+  "samples": [
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20240427_run_1.gpkg",
+    "n_polygons": 54,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 843.3,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 173.6
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 11.4
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 62.3
+     },
+     "6.0": {
+      "n": 6,
+      "area_ha": 71.5
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 149.5
+     },
+     "104.0": {
+      "n": 11,
+      "area_ha": 177.7
+     },
+     "107.0": {
+      "n": 5,
+      "area_ha": 197.3
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20240427_run_2.gpkg",
+    "n_polygons": 54,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 803.3,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 163.1
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 23.5
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 60.0
+     },
+     "6.0": {
+      "n": 6,
+      "area_ha": 94.3
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 114.2
+     },
+     "104.0": {
+      "n": 11,
+      "area_ha": 153.8
+     },
+     "107.0": {
+      "n": 5,
+      "area_ha": 194.3
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20240427_run_3.gpkg",
+    "n_polygons": 50,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 752.2,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 190.9
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 8.2
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 43.3
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 61.4
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 162.4
+     },
+     "104.0": {
+      "n": 8,
+      "area_ha": 141.1
+     },
+     "107.0": {
+      "n": 5,
+      "area_ha": 144.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20240427_run_4.gpkg",
+    "n_polygons": 56,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 836.8,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 207.2
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 11.4
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 50.8
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 49.0
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 132.5
+     },
+     "104.0": {
+      "n": 13,
+      "area_ha": 177.8
+     },
+     "106.0": {
+      "n": 1,
+      "area_ha": 3.3
+     },
+     "107.0": {
+      "n": 5,
+      "area_ha": 204.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20240427_run_5.gpkg",
+    "n_polygons": 60,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 822.0,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 202.7
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 8.2
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 41.4
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 74.1
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 81.0
+     },
+     "102.0": {
+      "n": 5,
+      "area_ha": 28.9
+     },
+     "104.0": {
+      "n": 12,
+      "area_ha": 165.9
+     },
+     "106.0": {
+      "n": 1,
+      "area_ha": 3.2
+     },
+     "107.0": {
+      "n": 5,
+      "area_ha": 216.7
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20240427_run_6.gpkg",
+    "n_polygons": 69,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 913.9,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 180.7
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 11.4
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 44.9
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 62.2
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 121.8
+     },
+     "102.0": {
+      "n": 11,
+      "area_ha": 86.7
+     },
+     "104.0": {
+      "n": 11,
+      "area_ha": 187.0
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 18.0
+     },
+     "107.0": {
+      "n": 5,
+      "area_ha": 201.3
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20240427_run_7.gpkg",
+    "n_polygons": 65,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 903.8,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 173.0
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 23.5
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 45.1
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 79.8
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 168.0
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 42.7
+     },
+     "104.0": {
+      "n": 11,
+      "area_ha": 212.7
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 14.0
+     },
+     "107.0": {
+      "n": 5,
+      "area_ha": 145.0
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20240427_run_8.gpkg",
+    "n_polygons": 81,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 918.1,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 173.0
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 23.5
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 45.1
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 79.8
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 168.0
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 42.7
+     },
+     "104.0": {
+      "n": 11,
+      "area_ha": 212.7
+     },
+     "105.0": {
+      "n": 16,
+      "area_ha": 14.3
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 14.0
+     },
+     "107.0": {
+      "n": 5,
+      "area_ha": 145.0
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20250127_run_1.gpkg",
+    "n_polygons": 55,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 617.3,
+    "per_class": {
+     "3.0": {
+      "n": 10,
+      "area_ha": 73.8
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 23.5
+     },
+     "5.0": {
+      "n": 10,
+      "area_ha": 78.2
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 50.3
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 78.5
+     },
+     "104.0": {
+      "n": 9,
+      "area_ha": 68.7
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 52.6
+     },
+     "107.0": {
+      "n": 8,
+      "area_ha": 191.7
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20251113_run_1.gpkg",
+    "n_polygons": 75,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 863.6,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 179.5
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 28.0
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 41.4
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 59.3
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 168.9
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 64.5
+     },
+     "104.0": {
+      "n": 5,
+      "area_ha": 44.1
+     },
+     "105.0": {
+      "n": 16,
+      "area_ha": 18.2
+     },
+     "106.0": {
+      "n": 4,
+      "area_ha": 43.8
+     },
+     "107.0": {
+      "n": 6,
+      "area_ha": 215.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20251113_run_2.gpkg",
+    "n_polygons": 76,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 658.4,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 162.0
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 23.5
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 39.8
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 37.7
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 92.4
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 45.3
+     },
+     "104.0": {
+      "n": 5,
+      "area_ha": 52.4
+     },
+     "105.0": {
+      "n": 16,
+      "area_ha": 13.6
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 41.9
+     },
+     "107.0": {
+      "n": 6,
+      "area_ha": 149.8
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20251113_run_3.gpkg",
+    "n_polygons": 76,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 747.6,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 162.4
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 23.5
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 34.7
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 64.9
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 131.7
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 60.0
+     },
+     "104.0": {
+      "n": 5,
+      "area_ha": 50.3
+     },
+     "105.0": {
+      "n": 16,
+      "area_ha": 18.1
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 56.6
+     },
+     "107.0": {
+      "n": 6,
+      "area_ha": 145.5
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20251113_run_4_GBA.gpkg",
+    "n_polygons": 79,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 752.6,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 162.4
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 23.5
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 34.7
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 64.9
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 131.7
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 60.0
+     },
+     "104.0": {
+      "n": 5,
+      "area_ha": 50.3
+     },
+     "105.0": {
+      "n": 19,
+      "area_ha": 23.0
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 56.6
+     },
+     "107.0": {
+      "n": 6,
+      "area_ha": 145.5
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20251113_run_5_GBA.gpkg",
+    "n_polygons": 68,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 729.2,
+    "per_class": {
+     "3.0": {
+      "n": 7,
+      "area_ha": 67.0
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 11.4
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 62.6
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 47.4
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 162.1
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 29.1
+     },
+     "104.0": {
+      "n": 5,
+      "area_ha": 46.6
+     },
+     "105.0": {
+      "n": 19,
+      "area_ha": 22.8
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 43.3
+     },
+     "107.0": {
+      "n": 6,
+      "area_ha": 236.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/testing_set_20251113_run_6_GBA.gpkg",
+    "n_polygons": 76,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 628.8,
+    "per_class": {
+     "3.0": {
+      "n": 9,
+      "area_ha": 74.6
+     },
+     "4.0": {
+      "n": 3,
+      "area_ha": 34.8
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 34.7
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 64.9
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 79.1
+     },
+     "101.0": {
+      "n": 4,
+      "area_ha": 9.2
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 56.1
+     },
+     "104.0": {
+      "n": 5,
+      "area_ha": 50.3
+     },
+     "105.0": {
+      "n": 19,
+      "area_ha": 23.0
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 56.6
+     },
+     "107.0": {
+      "n": 6,
+      "area_ha": 145.5
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20240427_run_1.gpkg",
+    "n_polygons": 125,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1804.0,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 404.7
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 92.4
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 91.9
+     },
+     "6.0": {
+      "n": 13,
+      "area_ha": 171.8
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 285.0
+     },
+     "104.0": {
+      "n": 25,
+      "area_ha": 333.2
+     },
+     "107.0": {
+      "n": 11,
+      "area_ha": 424.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20240427_run_2.gpkg",
+    "n_polygons": 125,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1844.0,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 415.1
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 80.3
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 94.2
+     },
+     "6.0": {
+      "n": 13,
+      "area_ha": 149.1
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 320.3
+     },
+     "104.0": {
+      "n": 25,
+      "area_ha": 357.2
+     },
+     "107.0": {
+      "n": 11,
+      "area_ha": 427.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20240427_run_3.gpkg",
+    "n_polygons": 119,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1825.4,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 387.4
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 95.5
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 110.9
+     },
+     "6.0": {
+      "n": 12,
+      "area_ha": 154.8
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 272.1
+     },
+     "104.0": {
+      "n": 19,
+      "area_ha": 290.6
+     },
+     "107.0": {
+      "n": 12,
+      "area_ha": 514.0
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20240427_run_4.gpkg",
+    "n_polygons": 131,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1943.2,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 371.1
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 92.4
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 103.4
+     },
+     "6.0": {
+      "n": 12,
+      "area_ha": 157.1
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 302.0
+     },
+     "104.0": {
+      "n": 29,
+      "area_ha": 462.9
+     },
+     "106.0": {
+      "n": 1,
+      "area_ha": 3.2
+     },
+     "107.0": {
+      "n": 13,
+      "area_ha": 451.1
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20240427_run_5.gpkg",
+    "n_polygons": 140,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2059.0,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 375.6
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 95.5
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 112.8
+     },
+     "6.0": {
+      "n": 12,
+      "area_ha": 132.0
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 353.5
+     },
+     "102.0": {
+      "n": 10,
+      "area_ha": 100.1
+     },
+     "104.0": {
+      "n": 28,
+      "area_ha": 446.8
+     },
+     "106.0": {
+      "n": 1,
+      "area_ha": 3.3
+     },
+     "107.0": {
+      "n": 13,
+      "area_ha": 439.2
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20240427_run_6.gpkg",
+    "n_polygons": 160,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2142.1,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 397.6
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 92.4
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 109.3
+     },
+     "6.0": {
+      "n": 12,
+      "area_ha": 143.9
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 312.7
+     },
+     "102.0": {
+      "n": 24,
+      "area_ha": 198.2
+     },
+     "104.0": {
+      "n": 25,
+      "area_ha": 397.1
+     },
+     "106.0": {
+      "n": 10,
+      "area_ha": 36.3
+     },
+     "107.0": {
+      "n": 13,
+      "area_ha": 454.6
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20240427_run_7.gpkg",
+    "n_polygons": 152,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2029.0,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 405.3
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 80.3
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 109.1
+     },
+     "6.0": {
+      "n": 12,
+      "area_ha": 126.3
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 266.5
+     },
+     "102.0": {
+      "n": 16,
+      "area_ha": 119.0
+     },
+     "104.0": {
+      "n": 25,
+      "area_ha": 371.4
+     },
+     "106.0": {
+      "n": 10,
+      "area_ha": 40.2
+     },
+     "107.0": {
+      "n": 13,
+      "area_ha": 510.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20240427_run_8.gpkg",
+    "n_polygons": 188,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2067.0,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 405.3
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 80.3
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 109.1
+     },
+     "6.0": {
+      "n": 12,
+      "area_ha": 126.3
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 266.5
+     },
+     "102.0": {
+      "n": 16,
+      "area_ha": 119.0
+     },
+     "104.0": {
+      "n": 25,
+      "area_ha": 371.4
+     },
+     "105.0": {
+      "n": 36,
+      "area_ha": 37.9
+     },
+     "106.0": {
+      "n": 10,
+      "area_ha": 40.2
+     },
+     "107.0": {
+      "n": 13,
+      "area_ha": 510.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20250127_run_1.gpkg",
+    "n_polygons": 130,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1849.6,
+    "per_class": {
+     "3.0": {
+      "n": 22,
+      "area_ha": 159.9
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 80.3
+     },
+     "5.0": {
+      "n": 23,
+      "area_ha": 195.5
+     },
+     "6.0": {
+      "n": 13,
+      "area_ha": 176.7
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 356.0
+     },
+     "104.0": {
+      "n": 21,
+      "area_ha": 253.3
+     },
+     "106.0": {
+      "n": 10,
+      "area_ha": 139.2
+     },
+     "107.0": {
+      "n": 20,
+      "area_ha": 488.8
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20251113_run_1.gpkg",
+    "n_polygons": 174,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1789.6,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 398.8
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 75.7
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 112.9
+     },
+     "6.0": {
+      "n": 12,
+      "area_ha": 146.8
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 265.6
+     },
+     "102.0": {
+      "n": 16,
+      "area_ha": 97.2
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 92.9
+     },
+     "105.0": {
+      "n": 36,
+      "area_ha": 34.1
+     },
+     "106.0": {
+      "n": 10,
+      "area_ha": 111.7
+     },
+     "107.0": {
+      "n": 14,
+      "area_ha": 453.8
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20251113_run_2.gpkg",
+    "n_polygons": 172,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1974.7,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 408.9
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 80.3
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 114.4
+     },
+     "6.0": {
+      "n": 10,
+      "area_ha": 147.3
+     },
+     "8.0": {
+      "n": 15,
+      "area_ha": 304.7
+     },
+     "102.0": {
+      "n": 16,
+      "area_ha": 116.4
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 104.5
+     },
+     "105.0": {
+      "n": 36,
+      "area_ha": 38.7
+     },
+     "106.0": {
+      "n": 12,
+      "area_ha": 139.6
+     },
+     "107.0": {
+      "n": 14,
+      "area_ha": 519.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20251113_run_3.gpkg",
+    "n_polygons": 172,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1885.5,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 408.5
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 80.3
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 119.5
+     },
+     "6.0": {
+      "n": 10,
+      "area_ha": 120.1
+     },
+     "8.0": {
+      "n": 15,
+      "area_ha": 265.4
+     },
+     "102.0": {
+      "n": 16,
+      "area_ha": 101.7
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 106.6
+     },
+     "105.0": {
+      "n": 36,
+      "area_ha": 34.2
+     },
+     "106.0": {
+      "n": 12,
+      "area_ha": 124.9
+     },
+     "107.0": {
+      "n": 14,
+      "area_ha": 524.3
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20251113_run_4_GBA.gpkg",
+    "n_polygons": 182,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1902.5,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 408.5
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 80.3
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 119.5
+     },
+     "6.0": {
+      "n": 10,
+      "area_ha": 120.1
+     },
+     "8.0": {
+      "n": 15,
+      "area_ha": 265.4
+     },
+     "102.0": {
+      "n": 16,
+      "area_ha": 101.7
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 106.6
+     },
+     "105.0": {
+      "n": 46,
+      "area_ha": 51.2
+     },
+     "106.0": {
+      "n": 12,
+      "area_ha": 124.9
+     },
+     "107.0": {
+      "n": 14,
+      "area_ha": 524.3
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20251113_run_5_GBA.gpkg",
+    "n_polygons": 158,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1584.3,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 162.3
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 92.4
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 91.7
+     },
+     "6.0": {
+      "n": 10,
+      "area_ha": 137.6
+     },
+     "8.0": {
+      "n": 15,
+      "area_ha": 235.0
+     },
+     "102.0": {
+      "n": 16,
+      "area_ha": 132.6
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 110.3
+     },
+     "105.0": {
+      "n": 46,
+      "area_ha": 51.4
+     },
+     "106.0": {
+      "n": 12,
+      "area_ha": 138.2
+     },
+     "107.0": {
+      "n": 14,
+      "area_ha": 432.8
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/Hanoi_polygons_of_each_run/training_set_20251113_run_6_GBA.gpkg",
+    "n_polygons": 170,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1662.4,
+    "per_class": {
+     "3.0": {
+      "n": 21,
+      "area_ha": 218.0
+     },
+     "4.0": {
+      "n": 7,
+      "area_ha": 106.5
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 119.5
+     },
+     "6.0": {
+      "n": 10,
+      "area_ha": 120.1
+     },
+     "8.0": {
+      "n": 15,
+      "area_ha": 185.7
+     },
+     "101.0": {
+      "n": 7,
+      "area_ha": 18.5
+     },
+     "102.0": {
+      "n": 15,
+      "area_ha": 87.0
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 106.6
+     },
+     "105.0": {
+      "n": 46,
+      "area_ha": 51.2
+     },
+     "106.0": {
+      "n": 12,
+      "area_ha": 124.9
+     },
+     "107.0": {
+      "n": 14,
+      "area_ha": 524.3
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/PRISMA_boundary_for_sample_collection/Grid_Verifying.gpkg",
+    "n_polygons": 64,
+    "crs": "EPSG:32648",
+    "columns": [
+     "id",
+     "left",
+     "top",
+     "right",
+     "bottom",
+     "row_index",
+     "col_index"
+    ],
+    "class_field": null,
+    "total_area_ha": 160000.0
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/PRISMA_boundary_for_sample_collection/PRISMA_Boundary.gpkg",
+    "n_polygons": 1,
+    "crs": "EPSG:32648",
+    "columns": [],
+    "class_field": null,
+    "total_area_ha": 91764.1
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/samples/LCZ_Samples_Hanoi.gpkg",
+    "n_polygons": 261,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2655.1,
+    "per_class": {
+     "3.0": {
+      "n": 60,
+      "area_ha": 571.0
+     },
+     "4.0": {
+      "n": 5,
+      "area_ha": 103.8
+     },
+     "5.0": {
+      "n": 19,
+      "area_ha": 154.2
+     },
+     "6.0": {
+      "n": 15,
+      "area_ha": 185.0
+     },
+     "8.0": {
+      "n": 22,
+      "area_ha": 397.1
+     },
+     "102.0": {
+      "n": 23,
+      "area_ha": 161.7
+     },
+     "104.0": {
+      "n": 15,
+      "area_ha": 156.9
+     },
+     "105.0": {
+      "n": 65,
+      "area_ha": 74.2
+     },
+     "106.0": {
+      "n": 17,
+      "area_ha": 181.5
+     },
+     "107.0": {
+      "n": 20,
+      "area_ha": 669.7
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/Sample_Collection/samples_april_2024.gpkg",
+    "n_polygons": 186,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2711.6,
+    "per_class": {
+     "3.0": {
+      "n": 54,
+      "area_ha": 528.6
+     },
+     "4.0": {
+      "n": 5,
+      "area_ha": 103.8
+     },
+     "5.0": {
+      "n": 32,
+      "area_ha": 268.2
+     },
+     "6.0": {
+      "n": 19,
+      "area_ha": 243.3
+     },
+     "8.0": {
+      "n": 24,
+      "area_ha": 434.5
+     },
+     "104.0": {
+      "n": 36,
+      "area_ha": 511.0
+     },
+     "107.0": {
+      "n": 16,
+      "area_ha": 622.3
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/testing_samples/testing_set_20250127.gpkg",
+    "n_polygons": 81,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 918.1,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 173.0
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 23.5
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 45.1
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 79.8
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 168.0
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 42.7
+     },
+     "104.0": {
+      "n": 11,
+      "area_ha": 212.7
+     },
+     "105.0": {
+      "n": 16,
+      "area_ha": 14.3
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 14.0
+     },
+     "107.0": {
+      "n": 5,
+      "area_ha": 145.0
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/testing_samples/testing_set_20251113.gpkg",
+    "n_polygons": 79,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 752.6,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 162.4
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 23.5
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 34.7
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 64.9
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 131.7
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 60.0
+     },
+     "104.0": {
+      "n": 5,
+      "area_ha": 50.3
+     },
+     "105.0": {
+      "n": 19,
+      "area_ha": 23.0
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 56.6
+     },
+     "107.0": {
+      "n": 6,
+      "area_ha": 145.5
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/training_samples/training_set_20250127.gpkg",
+    "n_polygons": 188,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2067.0,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 405.3
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 80.3
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 109.1
+     },
+     "6.0": {
+      "n": 12,
+      "area_ha": 126.3
+     },
+     "8.0": {
+      "n": 17,
+      "area_ha": 266.5
+     },
+     "102.0": {
+      "n": 16,
+      "area_ha": 119.0
+     },
+     "104.0": {
+      "n": 25,
+      "area_ha": 371.4
+     },
+     "105.0": {
+      "n": 36,
+      "area_ha": 37.9
+     },
+     "106.0": {
+      "n": 10,
+      "area_ha": 40.2
+     },
+     "107.0": {
+      "n": 13,
+      "area_ha": 510.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/layers/training_samples/training_set_20251113.gpkg",
+    "n_polygons": 182,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1902.5,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 408.5
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 80.3
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 119.5
+     },
+     "6.0": {
+      "n": 10,
+      "area_ha": 120.1
+     },
+     "8.0": {
+      "n": 15,
+      "area_ha": 265.4
+     },
+     "102.0": {
+      "n": 16,
+      "area_ha": 101.7
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 106.6
+     },
+     "105.0": {
+      "n": 46,
+      "area_ha": 51.2
+     },
+     "106.0": {
+      "n": 12,
+      "area_ha": 124.9
+     },
+     "107.0": {
+      "n": 14,
+      "area_ha": 524.3
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/study_area/study_area_20251113.gpkg",
+    "n_polygons": 1,
+    "crs": "EPSG:32648",
+    "columns": [],
+    "class_field": null,
+    "total_area_ha": 130667.0
+   },
+   {
+    "path": "PRISMA_S2_Processing_Hanoi/study_area/study_area_Jan_2026.gpkg",
+    "n_polygons": 1,
+    "crs": "EPSG:32648",
+    "columns": [],
+    "class_field": null,
+    "total_area_ha": 316141.1
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/Hanoi/training_samples/testing_set_20251113.gpkg",
+    "n_polygons": 79,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 752.6,
+    "per_class": {
+     "3.0": {
+      "n": 18,
+      "area_ha": 162.4
+     },
+     "4.0": {
+      "n": 1,
+      "area_ha": 23.5
+     },
+     "5.0": {
+      "n": 6,
+      "area_ha": 34.7
+     },
+     "6.0": {
+      "n": 5,
+      "area_ha": 64.9
+     },
+     "8.0": {
+      "n": 7,
+      "area_ha": 131.7
+     },
+     "102.0": {
+      "n": 7,
+      "area_ha": 60.0
+     },
+     "104.0": {
+      "n": 5,
+      "area_ha": 50.3
+     },
+     "105.0": {
+      "n": 19,
+      "area_ha": 23.0
+     },
+     "106.0": {
+      "n": 5,
+      "area_ha": 56.6
+     },
+     "107.0": {
+      "n": 6,
+      "area_ha": 145.5
+     }
+    }
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/Hanoi/training_samples/training_set_20251113.gpkg",
+    "n_polygons": 182,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ",
+     "Length"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1902.5,
+    "per_class": {
+     "3.0": {
+      "n": 42,
+      "area_ha": 408.5
+     },
+     "4.0": {
+      "n": 4,
+      "area_ha": 80.3
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 119.5
+     },
+     "6.0": {
+      "n": 10,
+      "area_ha": 120.1
+     },
+     "8.0": {
+      "n": 15,
+      "area_ha": 265.4
+     },
+     "102.0": {
+      "n": 16,
+      "area_ha": 101.7
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 106.6
+     },
+     "105.0": {
+      "n": 46,
+      "area_ha": 51.2
+     },
+     "106.0": {
+      "n": 12,
+      "area_ha": 124.9
+     },
+     "107.0": {
+      "n": 14,
+      "area_ha": 524.3
+     }
+    }
+   }
+  ]
+ },
+ "HCMC": {
+  "rasters": [
+   {
+    "path": "PRISMA_S2_Processing_HCMC/PCs/N_PCs/N_PCs_20250319_30m.tif",
+    "size_mb": 25.6,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 5,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": -2.1630139350891113,
+    "max": 8.01783561706543,
+    "mean": -0.0
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/PCs/PCs_20250319_30m.tif",
+    "size_mb": 57.9,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 10,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": -2.1630139350891113,
+    "max": 8.01783561706543,
+    "mean": -0.0
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/PCs/PCs_20250319_30m_Selected.tif",
+    "size_mb": 25.6,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 5,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": -2.1630139350891113,
+    "max": 8.01783561706543,
+    "mean": -0.0
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/PCs/PCs_20250319_masked_30m.tif",
+    "size_mb": 57.9,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 10,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": NaN,
+    "max": NaN,
+    "mean": NaN
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/PRISMA_outputs/PR_pan_20250319_NotCor_5m.tif",
+    "size_mb": 208.6,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/PRISMA_outputs/PR_rgbn_20250319_NotCor_30m.tif",
+    "size_mb": 23.2,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 0.8364332318305969,
+    "mean": 0.0715
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/PRISMA_outputs/coregistered/PR_20250319_30m.tif",
+    "size_mb": 1384.3,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/PRISMA_outputs/coregistered/PR_VNIR_20250319_30m.tif",
+    "size_mb": 382.3,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/PRISMA_outputs/coregistered/PR_pan_20250319_5m.tif",
+    "size_mb": 208.6,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/PRISMA_outputs/coregistered/PR_rgbn_20250319_30m.tif",
+    "size_mb": 23.2,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 0.800947904586792,
+    "mean": 0.0717
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/S2_outputs/March/S2_20240416_20m.tif",
+    "size_mb": 921.6,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/S2_outputs/March/S2_20240416_20m_all_bands_clip.tif",
+    "size_mb": 117.5,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 9,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": -0.10000000149011612,
+    "max": 1.395400047302246,
+    "mean": 0.0976
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/S2_outputs/March/S2_20240416_20m_clip.tif",
+    "size_mb": 52.2,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": -0.10000000149011612,
+    "max": 1.395400047302246,
+    "mean": 0.0976
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/S2_outputs/March/S2_20240416_30m_all_bands_clip.tif",
+    "size_mb": 52.2,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1224,
+    "height": 1184,
+    "bands": 9,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175480,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": -0.10000000149011612,
+    "max": 1.077943205833435,
+    "mean": 0.0976
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/S2_outputs/March/S2_20240416_30m_clip.tif",
+    "size_mb": 23.2,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1224,
+    "height": 1184,
+    "bands": 4,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175480,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": -0.10000000149011612,
+    "max": 1.077943205833435,
+    "mean": 0.0976
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/S2_outputs/March/S2_20240416_5m_clip.tif",
+    "size_mb": 835.3,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/S2/classified_Random Forest_20240416_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 33.907
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/S2/classified_Random Forest_20240416_20m_GBA_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 30.3859
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/S2/classified_Random Forest_20240416_20m_revision_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 31.1212
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/S2/classified_Random Forest_20240416_20m_run_2.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 30.7196
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/S2/classified_Random Forest_20240416_medianfilter_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 32.3239
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/S2/classified_Random Forest_20240416_medianfilter_20m_GBA_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 28.3316
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/S2/classified_Random Forest_20240416_medianfilter_20m_revision_run_1.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 29.4767
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/S2/classified_Random Forest_20240416_medianfilter_20m_run_2.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 28.7867
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/classified_RandomForest_20250319_30m.tif",
+    "size_mb": 5.7,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1204,
+    "height": 1178,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663420,
+     1175570,
+     699540,
+     1210910
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 28.9285
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/classified_RandomForest_20250319_30m_GBA_run_1.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 29.3181
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/classified_RandomForest_20250319_30m_revision_run_1.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 29.6145
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/classified_RandomForest_20250319_30m_revision_run_2.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 29.9324
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/classified_RandomForest_20250319_30m_run_5.tif",
+    "size_mb": 5.7,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1204,
+    "height": 1178,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663420,
+     1175570,
+     699540,
+     1210910
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 28.4363
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/classified_RandomForest_20250319_medianfilter_30m.tif",
+    "size_mb": 5.7,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1204,
+    "height": 1178,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663420,
+     1175570,
+     699540,
+     1210910
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 27.9229
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/classified_RandomForest_20250319_medianfilter_30m_GBA_run_1.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 28.2687
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/classified_RandomForest_20250319_medianfilter_30m_revision_run_1.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 28.7304
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/classified_RandomForest_20250319_medianfilter_30m_revision_run_2.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 29.1161
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/classified_images/classified_RandomForest_20250319_medianfilter_30m_run_5.tif",
+    "size_mb": 5.7,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1204,
+    "height": 1178,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663420,
+     1175570,
+     699540,
+     1210910
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 27.2617
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCP_test/rerference_rasters_useful_for_future/Sky_View_Factor_3m_AV_GBA.tif",
+    "size_mb": 1370.0,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCP_test/rerference_rasters_useful_for_future/building_height_binary_GBA.tif",
+    "size_mb": 1370.0,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/10m/Tree_Canopy_Height_10m_AV.tif",
+    "size_mb": 19.1,
+    "crs": "EPSG:32648",
+    "res": 10.0,
+    "width": 4380,
+    "height": 4358,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     659010,
+     1174740,
+     702810,
+     1218320
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 39.0,
+    "mean": 5.7609
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/20m/Building_Heights_20m_AV.tif",
+    "size_mb": 61.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 109.45752292209201,
+    "mean": 0.8881
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/20m/Building_Surface_Fraction_20m_AV.tif",
+    "size_mb": 61.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1353
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/20m/Imperviousness_Surface_Fraction_20m_AV.tif",
+    "size_mb": 61.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.292
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/20m/Sky_View_Factor_20m_AV.tif",
+    "size_mb": 30.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.059686750173568726,
+    "max": 1.0,
+    "mean": 0.935
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/20m/Tree_Canopy_Height_20m_AV.tif",
+    "size_mb": 7.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 39.0,
+    "mean": 6.2816
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/30m/Building_Heights_30m_AV.tif",
+    "size_mb": 27.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1605,
+    "height": 2113,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161928,
+     706564,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 99.55252883911133,
+    "mean": 0.8881
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/30m/Building_Surface_Fraction_30m_AV.tif",
+    "size_mb": 27.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1605,
+    "height": 2113,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161928,
+     706564,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1353
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/30m/Imperviousness_Surface_Fraction_30m_AV.tif",
+    "size_mb": 27.1,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1605,
+    "height": 2113,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161928,
+     706564,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.292
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/30m/Sky_View_Factor_30m_AV.tif",
+    "size_mb": 13.6,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1605,
+    "height": 2113,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     658414,
+     1161928,
+     706564,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.14595675468444824,
+    "max": 1.0,
+    "mean": 0.935
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/30m/Tree_Canopy_Height_30m_AV.tif",
+    "size_mb": 3.4,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1605,
+    "height": 2113,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161928,
+     706564,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 39.0,
+    "mean": 6.2793
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/3m/Building_Heights_3m_AV.tif",
+    "size_mb": 1100.2,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_AV/3m/Building_Surface_Fraction_3m_AV.tif",
+    "size_mb": 1100.3,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/20m/Building_Heights_20m_S.tif",
+    "size_mb": 30.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0081
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/20m/Building_Surface_Fraction_20m_S.tif",
+    "size_mb": 30.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1353
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/20m/Imperviousness_Surface_Fraction_20m_S.tif",
+    "size_mb": 30.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.292
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/20m/Sky_View_Factor_20m_S.tif",
+    "size_mb": 30.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.9308
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/20m/Tree_Canopy_Height_20m_S.tif",
+    "size_mb": 30.5,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1611
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/30m/Building_Heights_30m_S.tif",
+    "size_mb": 13.6,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1605,
+    "height": 2113,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161928,
+     706564,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0089
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/30m/Building_Surface_Fraction_30m_S.tif",
+    "size_mb": 13.6,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1605,
+    "height": 2113,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161928,
+     706564,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1353
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/30m/Imperviousness_Surface_Fraction_30m_S.tif",
+    "size_mb": 13.6,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1605,
+    "height": 2113,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161928,
+     706564,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.292
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/30m/Sky_View_Factor_30m_S.tif",
+    "size_mb": 13.6,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1605,
+    "height": 2113,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     658414,
+     1161928,
+     706564,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.9239
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/30m/Tree_Canopy_Height_30m_S.tif",
+    "size_mb": 13.6,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1605,
+    "height": 2113,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161928,
+     706564,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.161
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped/Building_Heights_20250319_30m.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1224,
+    "height": 1185,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663094,
+     1175458,
+     699814,
+     1211008
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0132
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped/Building_Surface_Fraction_20250319_30m.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1224,
+    "height": 1185,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663094,
+     1175458,
+     699814,
+     1211008
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1869
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped/Imperviousness_Surface_Fraction_20250319_30m.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1224,
+    "height": 1185,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663094,
+     1175458,
+     699814,
+     1211008
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.415
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped/Sky_View_Factor_20250319_30m.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1224,
+    "height": 1185,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     663094,
+     1175458,
+     699814,
+     1211008
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.8892
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped/Tree_Canopy_Height_20250319_30m.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1224,
+    "height": 1185,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663094,
+     1175458,
+     699814,
+     1211008
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1352
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Building_Heights_20240812_20m.tif",
+    "size_mb": 13.7,
+    "crs": "EPSG:32633",
+    "res": 20.0,
+    "width": 1863,
+    "height": 1842,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     281651,
+     4618946,
+     318903,
+     4655777
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0074
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Building_Heights_20240910_20m.tif",
+    "size_mb": 13.7,
+    "crs": "EPSG:32633",
+    "res": 20.0,
+    "width": 1863,
+    "height": 1843,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     277192,
+     4621206,
+     314444,
+     4658057
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0075
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Building_Heights_20250319_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1837,
+    "height": 1778,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663114,
+     1175458,
+     699854,
+     1211018
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.012
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Building_Surface_Fraction_20240812_20m.tif",
+    "size_mb": 27.5,
+    "crs": "EPSG:32633",
+    "res": 20.0,
+    "width": 1863,
+    "height": 1842,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     281651,
+     4618946,
+     318903,
+     4655777
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0705
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Building_Surface_Fraction_20240910_20m.tif",
+    "size_mb": 27.5,
+    "crs": "EPSG:32633",
+    "res": 20.0,
+    "width": 1863,
+    "height": 1843,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     277192,
+     4621206,
+     314444,
+     4658057
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0715
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Building_Surface_Fraction_20250319_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1837,
+    "height": 1778,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663114,
+     1175458,
+     699854,
+     1211018
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1869
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Imperviousness_Surface_Fraction_20240812_20m.tif",
+    "size_mb": 13.7,
+    "crs": "EPSG:32633",
+    "res": 20.0,
+    "width": 1863,
+    "height": 1841,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     281653,
+     4618946,
+     318916,
+     4655770
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1744
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Imperviousness_Surface_Fraction_20240910_20m.tif",
+    "size_mb": 13.7,
+    "crs": "EPSG:32633",
+    "res": 20.0,
+    "width": 1863,
+    "height": 1842,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     277193,
+     4621206,
+     314456,
+     4658050
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1797
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Imperviousness_Surface_Fraction_20250319_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1837,
+    "height": 1778,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663114,
+     1175458,
+     699854,
+     1211018
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.4151
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Sky_View_Factor_20240812_20m.tif",
+    "size_mb": 27.5,
+    "crs": "EPSG:32633",
+    "res": 20.0,
+    "width": 1863,
+    "height": 1842,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     281650,
+     4618944,
+     318905,
+     4655779
+    ],
+    "descriptions": [],
+    "min": 0.08863502135500312,
+    "max": 1.0,
+    "mean": 0.9253
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Sky_View_Factor_20240910_20m.tif",
+    "size_mb": 27.5,
+    "crs": "EPSG:32633",
+    "res": 20.0,
+    "width": 1863,
+    "height": 1843,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     277190,
+     4621204,
+     314446,
+     4658059
+    ],
+    "descriptions": [],
+    "min": 0.08863502135500312,
+    "max": 1.0,
+    "mean": 0.9271
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Sky_View_Factor_20250319_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1837,
+    "height": 1778,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     663114,
+     1175458,
+     699854,
+     1211018
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.8994
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Tree_Canopy_Height_20240812_20m.tif",
+    "size_mb": 219.4,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Tree_Canopy_Height_20240910_20m.tif",
+    "size_mb": 219.5,
+    "skipped": "cloud-only, not downloaded"
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/UCPs_S/clipped_S2/Tree_Canopy_Height_20250319_20m.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1837,
+    "height": 1778,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": null,
+    "bounds": [
+     663114,
+     1175458,
+     699854,
+     1211018
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1353
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/testing_samples/testing_set_20240416_20m.tif",
+    "size_mb": 3.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.3762
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/testing_samples/testing_set_20250319_20m.tif",
+    "size_mb": 3.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.5197
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/testing_samples/testing_set_20250319_30m.tif",
+    "size_mb": 1.5,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.52
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/training_samples/training_set_20240416_20m.tif",
+    "size_mb": 3.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.9107
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/training_samples/training_set_20250319_20m.tif",
+    "size_mb": 3.3,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.9107
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/training_samples/training_set_20250319_30m.tif",
+    "size_mb": 1.5,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 107.0,
+    "mean": 0.9129
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/LCZ_maps/classified_Random Forest_20240416_medianfilter_20m_S2_HCMC.tif",
+    "size_mb": 13.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 1836,
+    "height": 1777,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175460,
+     699840,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 28.7867
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/LCZ_maps/classified_RandomForest_20250319_medianfilter_30m_PRISMA_HCMC.tif",
+    "size_mb": 5.8,
+    "crs": "EPSG:32648",
+    "res": 30.0,
+    "width": 1223,
+    "height": 1184,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": NaN,
+    "bounds": [
+     663120,
+     1175480,
+     699810,
+     1211000
+    ],
+    "descriptions": [],
+    "min": 1.0,
+    "max": 107.0,
+    "mean": 29.1161
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/UCPs_AV_20m/Building_Heights_20m_AV.tif",
+    "size_mb": 61.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 109.45752292209201,
+    "mean": 0.8881
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/UCPs_AV_20m/Building_Surface_Fraction_20m_AV.tif",
+    "size_mb": 61.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.1353
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/UCPs_AV_20m/Imperviousness_Surface_Fraction_20m_AV.tif",
+    "size_mb": 61.1,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float64",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.292
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/UCPs_AV_20m/Sky_View_Factor_20m_AV.tif",
+    "size_mb": 30.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.059686750173568726,
+    "max": 1.0,
+    "mean": 0.935
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/UCPs_AV_20m/Tree_Canopy_Height_20m_AV.tif",
+    "size_mb": 7.6,
+    "crs": "EPSG:32648",
+    "res": 20.0,
+    "width": 2408,
+    "height": 3170,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": null,
+    "bounds": [
+     658414,
+     1161918,
+     706574,
+     1225318
+    ],
+    "descriptions": [],
+    "min": 0.0,
+    "max": 39.0,
+    "mean": 6.2816
+   }
+  ],
+  "samples": [
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/LCZ_Samples/Main_Samples_20240416.gpkg",
+    "n_polygons": 198,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 3648.0,
+    "per_class": {
+     "1.0": {
+      "n": 13,
+      "area_ha": 116.9
+     },
+     "2.0": {
+      "n": 17,
+      "area_ha": 236.0
+     },
+     "3.0": {
+      "n": 36,
+      "area_ha": 419.4
+     },
+     "4.0": {
+      "n": 9,
+      "area_ha": 143.7
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 197.3
+     },
+     "6.0": {
+      "n": 24,
+      "area_ha": 421.7
+     },
+     "8.0": {
+      "n": 11,
+      "area_ha": 290.0
+     },
+     "9.0": {
+      "n": 9,
+      "area_ha": 259.2
+     },
+     "101.0": {
+      "n": 14,
+      "area_ha": 286.2
+     },
+     "102.0": {
+      "n": 9,
+      "area_ha": 215.2
+     },
+     "104.0": {
+      "n": 14,
+      "area_ha": 268.7
+     },
+     "105.0": {
+      "n": 5,
+      "area_ha": 59.5
+     },
+     "106.0": {
+      "n": 14,
+      "area_ha": 150.4
+     },
+     "107.0": {
+      "n": 10,
+      "area_ha": 583.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/LCZ_Samples/Main_Samples_20250319.gpkg",
+    "n_polygons": 195,
+    "crs": "EPSG:32648",
+    "columns": [
+     "area",
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 3763.4,
+    "per_class": {
+     "1.0": {
+      "n": 13,
+      "area_ha": 116.9
+     },
+     "2.0": {
+      "n": 17,
+      "area_ha": 236.0
+     },
+     "3.0": {
+      "n": 36,
+      "area_ha": 428.0
+     },
+     "4.0": {
+      "n": 9,
+      "area_ha": 143.7
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 197.3
+     },
+     "6.0": {
+      "n": 24,
+      "area_ha": 421.7
+     },
+     "8.0": {
+      "n": 11,
+      "area_ha": 290.0
+     },
+     "9.0": {
+      "n": 9,
+      "area_ha": 259.2
+     },
+     "101.0": {
+      "n": 14,
+      "area_ha": 286.2
+     },
+     "102.0": {
+      "n": 9,
+      "area_ha": 215.2
+     },
+     "104.0": {
+      "n": 13,
+      "area_ha": 230.3
+     },
+     "105.0": {
+      "n": 5,
+      "area_ha": 46.9
+     },
+     "106.0": {
+      "n": 12,
+      "area_ha": 308.1
+     },
+     "107.0": {
+      "n": 10,
+      "area_ha": 583.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/LCZ_Samples/Training_Samples_hcmc_reference_old/training_set_20250319.gpkg",
+    "n_polygons": 239,
+    "crs": "EPSG:32648",
+    "columns": [
+     "id",
+     "area",
+     "LCZ",
+     "Area_1",
+     "Latitude",
+     "Longitude"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 4629.8,
+    "per_class": {
+     "1.0": {
+      "n": 13,
+      "area_ha": 116.9
+     },
+     "2.0": {
+      "n": 17,
+      "area_ha": 236.0
+     },
+     "3.0": {
+      "n": 22,
+      "area_ha": 315.5
+     },
+     "4.0": {
+      "n": 9,
+      "area_ha": 143.7
+     },
+     "5.0": {
+      "n": 13,
+      "area_ha": 197.3
+     },
+     "6.0": {
+      "n": 22,
+      "area_ha": 405.5
+     },
+     "8.0": {
+      "n": 19,
+      "area_ha": 694.1
+     },
+     "9.0": {
+      "n": 14,
+      "area_ha": 594.7
+     },
+     "10.0": {
+      "n": 6,
+      "area_ha": 187.4
+     },
+     "101.0": {
+      "n": 14,
+      "area_ha": 286.2
+     },
+     "102.0": {
+      "n": 9,
+      "area_ha": 215.2
+     },
+     "104.0": {
+      "n": 13,
+      "area_ha": 230.3
+     },
+     "105.0": {
+      "n": 6,
+      "area_ha": 115.0
+     },
+     "106.0": {
+      "n": 12,
+      "area_ha": 308.1
+     },
+     "107.0": {
+      "n": 10,
+      "area_ha": 583.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/LCZ_Samples/Training_Samples_hcmc_reference_old/training_set_20250319_corrected.gpkg",
+    "n_polygons": 239,
+    "crs": "EPSG:32648",
+    "columns": [
+     "id",
+     "area",
+     "LCZ",
+     "Area_1",
+     "Latitude",
+     "Longitude"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 4629.8,
+    "per_class": {
+     "1.0": {
+      "n": 17,
+      "area_ha": 116.9
+     },
+     "2.0": {
+      "n": 19,
+      "area_ha": 236.0
+     },
+     "3.0": {
+      "n": 24,
+      "area_ha": 315.5
+     },
+     "4.0": {
+      "n": 9,
+      "area_ha": 143.7
+     },
+     "5.0": {
+      "n": 17,
+      "area_ha": 197.3
+     },
+     "6.0": {
+      "n": 34,
+      "area_ha": 405.5
+     },
+     "8.0": {
+      "n": 20,
+      "area_ha": 694.1
+     },
+     "9.0": {
+      "n": 16,
+      "area_ha": 594.7
+     },
+     "10.0": {
+      "n": 6,
+      "area_ha": 187.4
+     },
+     "101.0": {
+      "n": 18,
+      "area_ha": 286.2
+     },
+     "102.0": {
+      "n": 15,
+      "area_ha": 215.2
+     },
+     "104.0": {
+      "n": 15,
+      "area_ha": 230.3
+     },
+     "105.0": {
+      "n": 6,
+      "area_ha": 115.0
+     },
+     "106.0": {
+      "n": 13,
+      "area_ha": 308.1
+     },
+     "107.0": {
+      "n": 10,
+      "area_ha": 583.9
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/LCZ_Samples/testing_set_20240416_Sentinel.gpkg",
+    "n_polygons": 59,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1030.4,
+    "per_class": {
+     "1.0": {
+      "n": 4,
+      "area_ha": 35.3
+     },
+     "2.0": {
+      "n": 5,
+      "area_ha": 57.5
+     },
+     "3.0": {
+      "n": 11,
+      "area_ha": 137.1
+     },
+     "4.0": {
+      "n": 3,
+      "area_ha": 27.1
+     },
+     "5.0": {
+      "n": 4,
+      "area_ha": 45.3
+     },
+     "6.0": {
+      "n": 7,
+      "area_ha": 81.2
+     },
+     "8.0": {
+      "n": 3,
+      "area_ha": 65.9
+     },
+     "9.0": {
+      "n": 3,
+      "area_ha": 142.8
+     },
+     "101.0": {
+      "n": 4,
+      "area_ha": 99.3
+     },
+     "102.0": {
+      "n": 3,
+      "area_ha": 32.8
+     },
+     "104.0": {
+      "n": 4,
+      "area_ha": 58.4
+     },
+     "105.0": {
+      "n": 1,
+      "area_ha": 7.8
+     },
+     "106.0": {
+      "n": 4,
+      "area_ha": 51.2
+     },
+     "107.0": {
+      "n": 3,
+      "area_ha": 188.8
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/LCZ_Samples/testing_set_20250319_PRISMA.gpkg",
+    "n_polygons": 60,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1175.0,
+    "per_class": {
+     "1.0": {
+      "n": 4,
+      "area_ha": 39.8
+     },
+     "2.0": {
+      "n": 5,
+      "area_ha": 49.7
+     },
+     "3.0": {
+      "n": 11,
+      "area_ha": 156.3
+     },
+     "4.0": {
+      "n": 3,
+      "area_ha": 21.3
+     },
+     "5.0": {
+      "n": 4,
+      "area_ha": 71.0
+     },
+     "6.0": {
+      "n": 7,
+      "area_ha": 107.9
+     },
+     "8.0": {
+      "n": 3,
+      "area_ha": 64.5
+     },
+     "9.0": {
+      "n": 3,
+      "area_ha": 40.4
+     },
+     "101.0": {
+      "n": 4,
+      "area_ha": 106.0
+     },
+     "102.0": {
+      "n": 3,
+      "area_ha": 69.9
+     },
+     "104.0": {
+      "n": 4,
+      "area_ha": 82.6
+     },
+     "105.0": {
+      "n": 2,
+      "area_ha": 29.5
+     },
+     "106.0": {
+      "n": 4,
+      "area_ha": 96.8
+     },
+     "107.0": {
+      "n": 3,
+      "area_ha": 239.3
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/LCZ_Samples/training_set_20240416_Sentinel.gpkg",
+    "n_polygons": 139,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2591.4,
+    "per_class": {
+     "1.0": {
+      "n": 9,
+      "area_ha": 81.6
+     },
+     "2.0": {
+      "n": 12,
+      "area_ha": 178.5
+     },
+     "3.0": {
+      "n": 25,
+      "area_ha": 282.2
+     },
+     "4.0": {
+      "n": 6,
+      "area_ha": 116.6
+     },
+     "5.0": {
+      "n": 9,
+      "area_ha": 152.0
+     },
+     "6.0": {
+      "n": 17,
+      "area_ha": 340.5
+     },
+     "8.0": {
+      "n": 8,
+      "area_ha": 224.2
+     },
+     "9.0": {
+      "n": 6,
+      "area_ha": 116.4
+     },
+     "101.0": {
+      "n": 10,
+      "area_ha": 186.9
+     },
+     "102.0": {
+      "n": 6,
+      "area_ha": 171.4
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 195.2
+     },
+     "105.0": {
+      "n": 4,
+      "area_ha": 51.7
+     },
+     "106.0": {
+      "n": 10,
+      "area_ha": 99.2
+     },
+     "107.0": {
+      "n": 7,
+      "area_ha": 395.0
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/LCZ_Samples/training_set_20250319_PRISMA.gpkg",
+    "n_polygons": 135,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2592.4,
+    "per_class": {
+     "1.0": {
+      "n": 9,
+      "area_ha": 77.0
+     },
+     "2.0": {
+      "n": 12,
+      "area_ha": 186.2
+     },
+     "3.0": {
+      "n": 25,
+      "area_ha": 263.0
+     },
+     "4.0": {
+      "n": 6,
+      "area_ha": 122.4
+     },
+     "5.0": {
+      "n": 9,
+      "area_ha": 126.3
+     },
+     "6.0": {
+      "n": 17,
+      "area_ha": 313.8
+     },
+     "8.0": {
+      "n": 8,
+      "area_ha": 225.6
+     },
+     "9.0": {
+      "n": 6,
+      "area_ha": 218.8
+     },
+     "101.0": {
+      "n": 10,
+      "area_ha": 180.2
+     },
+     "102.0": {
+      "n": 6,
+      "area_ha": 145.3
+     },
+     "104.0": {
+      "n": 9,
+      "area_ha": 147.8
+     },
+     "105.0": {
+      "n": 3,
+      "area_ha": 29.9
+     },
+     "106.0": {
+      "n": 8,
+      "area_ha": 211.3
+     },
+     "107.0": {
+      "n": 7,
+      "area_ha": 344.6
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/testing_samples/testing_set_20240416.gpkg",
+    "n_polygons": 59,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1030.4,
+    "per_class": {
+     "1.0": {
+      "n": 4,
+      "area_ha": 35.3
+     },
+     "2.0": {
+      "n": 5,
+      "area_ha": 57.5
+     },
+     "3.0": {
+      "n": 11,
+      "area_ha": 137.1
+     },
+     "4.0": {
+      "n": 3,
+      "area_ha": 27.1
+     },
+     "5.0": {
+      "n": 4,
+      "area_ha": 45.3
+     },
+     "6.0": {
+      "n": 7,
+      "area_ha": 81.2
+     },
+     "8.0": {
+      "n": 3,
+      "area_ha": 65.9
+     },
+     "9.0": {
+      "n": 3,
+      "area_ha": 142.8
+     },
+     "101.0": {
+      "n": 4,
+      "area_ha": 99.3
+     },
+     "102.0": {
+      "n": 3,
+      "area_ha": 32.8
+     },
+     "104.0": {
+      "n": 4,
+      "area_ha": 58.4
+     },
+     "105.0": {
+      "n": 1,
+      "area_ha": 7.8
+     },
+     "106.0": {
+      "n": 4,
+      "area_ha": 51.2
+     },
+     "107.0": {
+      "n": 3,
+      "area_ha": 188.8
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/testing_samples/testing_set_20250319.gpkg",
+    "n_polygons": 60,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1175.0,
+    "per_class": {
+     "1.0": {
+      "n": 4,
+      "area_ha": 39.8
+     },
+     "2.0": {
+      "n": 5,
+      "area_ha": 49.7
+     },
+     "3.0": {
+      "n": 11,
+      "area_ha": 156.3
+     },
+     "4.0": {
+      "n": 3,
+      "area_ha": 21.3
+     },
+     "5.0": {
+      "n": 4,
+      "area_ha": 71.0
+     },
+     "6.0": {
+      "n": 7,
+      "area_ha": 107.9
+     },
+     "8.0": {
+      "n": 3,
+      "area_ha": 64.5
+     },
+     "9.0": {
+      "n": 3,
+      "area_ha": 40.4
+     },
+     "101.0": {
+      "n": 4,
+      "area_ha": 106.0
+     },
+     "102.0": {
+      "n": 3,
+      "area_ha": 69.9
+     },
+     "104.0": {
+      "n": 4,
+      "area_ha": 82.6
+     },
+     "105.0": {
+      "n": 2,
+      "area_ha": 29.5
+     },
+     "106.0": {
+      "n": 4,
+      "area_ha": 96.8
+     },
+     "107.0": {
+      "n": 3,
+      "area_ha": 239.3
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/training_samples/training_set_20240416.gpkg",
+    "n_polygons": 139,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2591.4,
+    "per_class": {
+     "1.0": {
+      "n": 9,
+      "area_ha": 81.6
+     },
+     "2.0": {
+      "n": 12,
+      "area_ha": 178.5
+     },
+     "3.0": {
+      "n": 25,
+      "area_ha": 282.2
+     },
+     "4.0": {
+      "n": 6,
+      "area_ha": 116.6
+     },
+     "5.0": {
+      "n": 9,
+      "area_ha": 152.0
+     },
+     "6.0": {
+      "n": 17,
+      "area_ha": 340.5
+     },
+     "8.0": {
+      "n": 8,
+      "area_ha": 224.2
+     },
+     "9.0": {
+      "n": 6,
+      "area_ha": 116.4
+     },
+     "101.0": {
+      "n": 10,
+      "area_ha": 186.9
+     },
+     "102.0": {
+      "n": 6,
+      "area_ha": 171.4
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 195.2
+     },
+     "105.0": {
+      "n": 4,
+      "area_ha": 51.7
+     },
+     "106.0": {
+      "n": 10,
+      "area_ha": 99.2
+     },
+     "107.0": {
+      "n": 7,
+      "area_ha": 395.0
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/layers/training_samples/training_set_20250319.gpkg",
+    "n_polygons": 135,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2592.4,
+    "per_class": {
+     "1.0": {
+      "n": 9,
+      "area_ha": 77.0
+     },
+     "2.0": {
+      "n": 12,
+      "area_ha": 186.2
+     },
+     "3.0": {
+      "n": 25,
+      "area_ha": 263.0
+     },
+     "4.0": {
+      "n": 6,
+      "area_ha": 122.4
+     },
+     "5.0": {
+      "n": 9,
+      "area_ha": 126.3
+     },
+     "6.0": {
+      "n": 17,
+      "area_ha": 313.8
+     },
+     "8.0": {
+      "n": 8,
+      "area_ha": 225.6
+     },
+     "9.0": {
+      "n": 6,
+      "area_ha": 218.8
+     },
+     "101.0": {
+      "n": 10,
+      "area_ha": 180.2
+     },
+     "102.0": {
+      "n": 6,
+      "area_ha": 145.3
+     },
+     "104.0": {
+      "n": 9,
+      "area_ha": 147.8
+     },
+     "105.0": {
+      "n": 3,
+      "area_ha": 29.9
+     },
+     "106.0": {
+      "n": 8,
+      "area_ha": 211.3
+     },
+     "107.0": {
+      "n": 7,
+      "area_ha": 344.6
+     }
+    }
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/study_area/study_area_20250319.gpkg",
+    "n_polygons": 1,
+    "crs": "EPSG:32648",
+    "columns": [],
+    "class_field": null,
+    "total_area_ha": 130322.9
+   },
+   {
+    "path": "PRISMA_S2_Processing_HCMC/study_area/study_area_Jan_2026.gpkg",
+    "n_polygons": 1,
+    "crs": "EPSG:32648",
+    "columns": [
+     "id"
+    ],
+    "class_field": null,
+    "total_area_ha": 305334.4
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/training_samples/testing_set_20240416.gpkg",
+    "n_polygons": 59,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1030.4,
+    "per_class": {
+     "1.0": {
+      "n": 4,
+      "area_ha": 35.3
+     },
+     "2.0": {
+      "n": 5,
+      "area_ha": 57.5
+     },
+     "3.0": {
+      "n": 11,
+      "area_ha": 137.1
+     },
+     "4.0": {
+      "n": 3,
+      "area_ha": 27.1
+     },
+     "5.0": {
+      "n": 4,
+      "area_ha": 45.3
+     },
+     "6.0": {
+      "n": 7,
+      "area_ha": 81.2
+     },
+     "8.0": {
+      "n": 3,
+      "area_ha": 65.9
+     },
+     "9.0": {
+      "n": 3,
+      "area_ha": 142.8
+     },
+     "101.0": {
+      "n": 4,
+      "area_ha": 99.3
+     },
+     "102.0": {
+      "n": 3,
+      "area_ha": 32.8
+     },
+     "104.0": {
+      "n": 4,
+      "area_ha": 58.4
+     },
+     "105.0": {
+      "n": 1,
+      "area_ha": 7.8
+     },
+     "106.0": {
+      "n": 4,
+      "area_ha": 51.2
+     },
+     "107.0": {
+      "n": 3,
+      "area_ha": 188.8
+     }
+    }
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/training_samples/testing_set_20250319.gpkg",
+    "n_polygons": 60,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 1175.0,
+    "per_class": {
+     "1.0": {
+      "n": 4,
+      "area_ha": 39.8
+     },
+     "2.0": {
+      "n": 5,
+      "area_ha": 49.7
+     },
+     "3.0": {
+      "n": 11,
+      "area_ha": 156.3
+     },
+     "4.0": {
+      "n": 3,
+      "area_ha": 21.3
+     },
+     "5.0": {
+      "n": 4,
+      "area_ha": 71.0
+     },
+     "6.0": {
+      "n": 7,
+      "area_ha": 107.9
+     },
+     "8.0": {
+      "n": 3,
+      "area_ha": 64.5
+     },
+     "9.0": {
+      "n": 3,
+      "area_ha": 40.4
+     },
+     "101.0": {
+      "n": 4,
+      "area_ha": 106.0
+     },
+     "102.0": {
+      "n": 3,
+      "area_ha": 69.9
+     },
+     "104.0": {
+      "n": 4,
+      "area_ha": 82.6
+     },
+     "105.0": {
+      "n": 2,
+      "area_ha": 29.5
+     },
+     "106.0": {
+      "n": 4,
+      "area_ha": 96.8
+     },
+     "107.0": {
+      "n": 3,
+      "area_ha": 239.3
+     }
+    }
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/training_samples/training_set_20240416.gpkg",
+    "n_polygons": 139,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2591.4,
+    "per_class": {
+     "1.0": {
+      "n": 9,
+      "area_ha": 81.6
+     },
+     "2.0": {
+      "n": 12,
+      "area_ha": 178.5
+     },
+     "3.0": {
+      "n": 25,
+      "area_ha": 282.2
+     },
+     "4.0": {
+      "n": 6,
+      "area_ha": 116.6
+     },
+     "5.0": {
+      "n": 9,
+      "area_ha": 152.0
+     },
+     "6.0": {
+      "n": 17,
+      "area_ha": 340.5
+     },
+     "8.0": {
+      "n": 8,
+      "area_ha": 224.2
+     },
+     "9.0": {
+      "n": 6,
+      "area_ha": 116.4
+     },
+     "101.0": {
+      "n": 10,
+      "area_ha": 186.9
+     },
+     "102.0": {
+      "n": 6,
+      "area_ha": 171.4
+     },
+     "104.0": {
+      "n": 10,
+      "area_ha": 195.2
+     },
+     "105.0": {
+      "n": 4,
+      "area_ha": 51.7
+     },
+     "106.0": {
+      "n": 10,
+      "area_ha": 99.2
+     },
+     "107.0": {
+      "n": 7,
+      "area_ha": 395.0
+     }
+    }
+   },
+   {
+    "path": "Project_Outputs/data_paper_RemoteSensing/HCMC/training_samples/training_set_20250319.gpkg",
+    "n_polygons": 135,
+    "crs": "EPSG:32648",
+    "columns": [
+     "LCZ"
+    ],
+    "class_field": "LCZ",
+    "total_area_ha": 2592.4,
+    "per_class": {
+     "1.0": {
+      "n": 9,
+      "area_ha": 77.0
+     },
+     "2.0": {
+      "n": 12,
+      "area_ha": 186.2
+     },
+     "3.0": {
+      "n": 25,
+      "area_ha": 263.0
+     },
+     "4.0": {
+      "n": 6,
+      "area_ha": 122.4
+     },
+     "5.0": {
+      "n": 9,
+      "area_ha": 126.3
+     },
+     "6.0": {
+      "n": 17,
+      "area_ha": 313.8
+     },
+     "8.0": {
+      "n": 8,
+      "area_ha": 225.6
+     },
+     "9.0": {
+      "n": 6,
+      "area_ha": 218.8
+     },
+     "101.0": {
+      "n": 10,
+      "area_ha": 180.2
+     },
+     "102.0": {
+      "n": 6,
+      "area_ha": 145.3
+     },
+     "104.0": {
+      "n": 9,
+      "area_ha": 147.8
+     },
+     "105.0": {
+      "n": 3,
+      "area_ha": 29.9
+     },
+     "106.0": {
+      "n": 8,
+      "area_ha": 211.3
+     },
+     "107.0": {
+      "n": 7,
+      "area_ha": 344.6
+     }
+    }
+   }
+  ]
+ },
+ "raw_ucp": [
+  {
+   "path": "LCZ_UCP_Data/HCMC/Raw_UCPs/ALOS DSM/ALOS_30m_hcmc.tif",
+   "size_mb": 11.9,
+   "crs": "EPSG:32648",
+   "res": 30.63,
+   "width": 1687,
+   "height": 3253,
+   "bands": 1,
+   "dtype": "int16",
+   "nodata": null,
+   "bounds": [
+    656673,
+    1144071,
+    708347,
+    1242213
+   ],
+   "descriptions": [],
+   "min": -96.0,
+   "max": 115.0,
+   "mean": 10.9908
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC/Raw_UCPs/Building_Height_GBA/gba_bh_3m.tif",
+   "size_mb": 1369.9,
+   "skipped": "cloud-only, not downloaded"
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC/Raw_UCPs/Building_Height_Google/Building_Height_4m_hcmc.tif",
+   "size_mb": 168.0,
+   "skipped": "cloud-only, not downloaded"
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC/Raw_UCPs/Canopy Height/Canopy_Height_10m_HCMC.tif",
+   "size_mb": 12.2,
+   "crs": "EPSG:32648",
+   "res": 10.0,
+   "width": 5089,
+   "height": 9798,
+   "bands": 1,
+   "dtype": "uint8",
+   "nodata": null,
+   "bounds": [
+    656930,
+    1144150,
+    707820,
+    1242130
+   ],
+   "descriptions": [
+    "b1"
+   ]
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC/Raw_UCPs/ESA_Land_cover_2021/ESA_WorldCover_10m (1).tif",
+   "size_mb": 4.7,
+   "crs": "EPSG:4326",
+   "res": 0.0,
+   "width": 5124,
+   "height": 9831,
+   "bands": 1,
+   "dtype": "uint8",
+   "nodata": null,
+   "bounds": [
+    106,
+    10,
+    107,
+    11
+   ],
+   "descriptions": [
+    "Map"
+   ]
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC/Raw_UCPs/ESRI_Land_cover/HCMC_ESRI_10m.tif",
+   "size_mb": 1.9,
+   "crs": "EPSG:32648",
+   "res": 10.0,
+   "width": 5089,
+   "height": 9798,
+   "bands": 1,
+   "dtype": "uint8",
+   "nodata": null,
+   "bounds": [
+    656930,
+    1144140,
+    707820,
+    1242120
+   ],
+   "descriptions": [
+    "b1"
+   ]
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/20m/Building_Heights_20m_AV.tif",
+   "size_mb": 61.1,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2408,
+   "height": 3170,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161918,
+    706574,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 97.71625,
+   "mean": 1.3147
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/20m/Building_Surface_Fraction_20m_AV.tif",
+   "size_mb": 61.1,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2408,
+   "height": 3170,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161918,
+    706574,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.224
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/20m/Imperviousness_Surface_Fraction_20m_AV.tif",
+   "size_mb": 61.1,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2408,
+   "height": 3170,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161918,
+    706574,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.292
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/20m/Sky_View_Factor_20m_AV.tif",
+   "size_mb": 30.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2408,
+   "height": 3170,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": -3.4028234663852886e+38,
+   "bounds": [
+    658414,
+    1161918,
+    706574,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.10778510570526123,
+   "max": 1.0,
+   "mean": 0.9615
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/20m/Tree_Canopy_Height_20m_AV.tif",
+   "size_mb": 7.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2408,
+   "height": 3170,
+   "bands": 1,
+   "dtype": "uint8",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161918,
+    706574,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 39.0,
+   "mean": 6.2816
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/30m/Building_Heights_30m_AV.tif",
+   "size_mb": 27.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 95.70679209183673,
+   "mean": 1.3151
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/30m/Building_Surface_Fraction_30m_AV.tif",
+   "size_mb": 27.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.224
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/30m/Building_Surface_Fraction_30m_AV_1.tif",
+   "size_mb": 27.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.224
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/30m/Imperviousness_Surface_Fraction_30m_AV.tif",
+   "size_mb": 27.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.292
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/30m/Sky_View_Factor_30m_AV.tif",
+   "size_mb": 13.6,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": -3.4028234663852886e+38,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.15968039631843567,
+   "max": 1.0,
+   "mean": 0.9615
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_AV/30m/Tree_Canopy_Height_30m_AV.tif",
+   "size_mb": 3.4,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "uint8",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 39.0,
+   "mean": 6.2793
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_S/20m/Building_Heights_20m_S.tif",
+   "size_mb": 30.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2408,
+   "height": 3170,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161918,
+    706574,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.0135
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_S/20m/Building_Surface_Fraction_20m_S.tif",
+   "size_mb": 30.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2408,
+   "height": 3170,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161918,
+    706574,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.224
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_S/20m/Imperviousness_Surface_Fraction_20m_S.tif",
+   "size_mb": 30.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2408,
+   "height": 3170,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161918,
+    706574,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.292
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_S/20m/Sky_View_Factor_20m_S.tif",
+   "size_mb": 30.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2408,
+   "height": 3170,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": -3.4028234663852886e+38,
+   "bounds": [
+    658414,
+    1161918,
+    706574,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.9569
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_S/20m/Tree_Canopy_Height_20m_S.tif",
+   "size_mb": 30.5,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2408,
+   "height": 3170,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161918,
+    706574,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.1611
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_S/30m/Building_Heights_30m_S.tif",
+   "size_mb": 13.6,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.0137
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_S/30m/Building_Surface_Fraction_30m_S.tif",
+   "size_mb": 13.6,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.224
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_S/30m/Imperviousness_Surface_Fraction_30m_S.tif",
+   "size_mb": 13.6,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.292
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_S/30m/Sky_View_Factor_30m_S.tif",
+   "size_mb": 13.6,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": -3.4028234663852886e+38,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.9542
+  },
+  {
+   "path": "LCZ_UCP_Data/HCMC_Processed_UCP_based_on_google_heights/UCPs_S/30m/Tree_Canopy_Height_30m_S.tif",
+   "size_mb": 13.6,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1605,
+   "height": 2113,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    658414,
+    1161928,
+    706564,
+    1225318
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.161
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi/Raw_UCPs/ALOS_DSM_Hanoi/Elevation_30m_Hanoi.tif",
+   "size_mb": 1.9,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1893,
+   "height": 1963,
+   "bands": 1,
+   "dtype": "int16",
+   "nodata": 32767.0,
+   "bounds": [
+    556945,
+    2293270,
+    613735,
+    2352160
+   ],
+   "descriptions": [],
+   "min": -54.0,
+   "max": 814.0,
+   "mean": 15.7889
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi/Raw_UCPs/Building_Height_GBA/Building_Heights_3m_AV.tif",
+   "size_mb": 1485.5,
+   "skipped": "cloud-only, not downloaded"
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi/Raw_UCPs/Building_Height_Google/Building_Height_4m_hanoi.tif",
+   "size_mb": 836.9,
+   "skipped": "cloud-only, not downloaded"
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi/Raw_UCPs/Canopy_Height_Hanoi/Canopy_Height_10m_Hanoi.tif",
+   "size_mb": 11.5,
+   "crs": "EPSG:32648",
+   "res": 9.68,
+   "width": 5860,
+   "height": 6074,
+   "bands": 1,
+   "dtype": "uint16",
+   "nodata": 255.0,
+   "bounds": [
+    556947,
+    2293332,
+    613697,
+    2352155
+   ],
+   "descriptions": []
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi/Raw_UCPs/ESA_Land_Cover_2021/ESA_Builtup_Imperviousness_Binary_10m.tif",
+   "size_mb": 143.9,
+   "crs": "EPSG:32648",
+   "res": 9.64,
+   "width": 5889,
+   "height": 6104,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": -3.4028234663852886e+38,
+   "bounds": [
+    556947,
+    2293334,
+    613696,
+    2352155
+   ],
+   "descriptions": []
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi/Raw_UCPs/ESA_Land_Cover_2021/ESA_WorldCover_10m.tif",
+   "size_mb": 3.5,
+   "crs": "EPSG:4326",
+   "res": 0.0,
+   "width": 6046,
+   "height": 5887,
+   "bands": 1,
+   "dtype": "uint8",
+   "nodata": null,
+   "bounds": [
+    106,
+    21,
+    106,
+    21
+   ],
+   "descriptions": [
+    "Map"
+   ]
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi/Raw_UCPs/ESRI/ESRI_Hanoi_10m.tif",
+   "size_mb": 36.2,
+   "crs": "EPSG:32648",
+   "res": 9.79,
+   "width": 5862,
+   "height": 6075,
+   "bands": 1,
+   "dtype": "uint8",
+   "nodata": null,
+   "bounds": [
+    556740,
+    2293045,
+    614114,
+    2352461
+   ],
+   "descriptions": []
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_AV/20m/Building_Heights_20m_AV.tif",
+   "size_mb": 63.3,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2768,
+   "height": 2856,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613177,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 99.2796875,
+   "mean": 1.1138
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_AV/20m/Building_Surface_Fraction_20m_AV.tif",
+   "size_mb": 63.3,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2768,
+   "height": 2856,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613177,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.1796
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_AV/20m/Sky_View_Factor_20m_AV.tif",
+   "size_mb": 31.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2768,
+   "height": 2856,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": -3.4028234663852886e+38,
+   "bounds": [
+    557817,
+    2293807,
+    613177,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.07370447367429733,
+   "max": 1.0,
+   "mean": 0.9704
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_AV/20m/Tree_Canopy_Height_20m_AV.tif",
+   "size_mb": 63.3,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2768,
+   "height": 2856,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613177,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 38.5,
+   "mean": 5.9172
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_AV/30m/Building_Heights_30m_AV.tif",
+   "size_mb": 28.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1845,
+   "height": 1904,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613167,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 98.6748046875,
+   "mean": 1.114
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_AV/30m/Building_Surface_Fraction_30m_AV.tif",
+   "size_mb": 28.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1845,
+   "height": 1904,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613167,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.1796
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_AV/30m/Imperviousness_Surface_Fraction_30m_AV.tif",
+   "size_mb": 28.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1845,
+   "height": 1904,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613167,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.2237
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_AV/30m/Sky_View_Factor_30m_AV.tif",
+   "size_mb": 14.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1845,
+   "height": 1904,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": -3.4028234663852886e+38,
+   "bounds": [
+    557817,
+    2293807,
+    613167,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.13211865723133087,
+   "max": 1.0,
+   "mean": 0.9704
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_AV/30m/Tree_Canopy_Height_30m_AV.tif",
+   "size_mb": 28.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1845,
+   "height": 1904,
+   "bands": 1,
+   "dtype": "float64",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613167,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 38.111111111111114,
+   "mean": 5.9168
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_S/20m/Building_Heights_20m_S.tif",
+   "size_mb": 31.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2768,
+   "height": 2856,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613177,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.0112
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_S/20m/Building_Surface_Fraction_20m_S.tif",
+   "size_mb": 31.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2768,
+   "height": 2856,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613177,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.1796
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_S/20m/Imperviousness_Surface_Fraction_20m_S.tif",
+   "size_mb": 31.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2768,
+   "height": 2856,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613177,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.2237
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_S/20m/Sky_View_Factor_20m_S.tif",
+   "size_mb": 31.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2768,
+   "height": 2856,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": -3.4028234663852886e+38,
+   "bounds": [
+    557817,
+    2293807,
+    613177,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.968
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_S/20m/Tree_Canopy_Height_20m_S.tif",
+   "size_mb": 31.6,
+   "crs": "EPSG:32648",
+   "res": 20.0,
+   "width": 2768,
+   "height": 2856,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613177,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.1537
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_S/30m/Building_Heights_30m_S.tif",
+   "size_mb": 14.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1845,
+   "height": 1904,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613167,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.0113
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_S/30m/Building_Surface_Fraction_30m_S.tif",
+   "size_mb": 14.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1845,
+   "height": 1904,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613167,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.1796
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_S/30m/Imperviousness_Surface_Fraction_30m_S.tif",
+   "size_mb": 14.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1845,
+   "height": 1904,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613167,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.2237
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_S/30m/Sky_View_Factor_30m_S.tif",
+   "size_mb": 14.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1845,
+   "height": 1904,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": -3.4028234663852886e+38,
+   "bounds": [
+    557817,
+    2293807,
+    613167,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.9659
+  },
+  {
+   "path": "LCZ_UCP_Data/Hanoi_Processed_UCP_based_on_google_Heights/UCPs_S/30m/Tree_Canopy_Height_30m_S.tif",
+   "size_mb": 14.1,
+   "crs": "EPSG:32648",
+   "res": 30.0,
+   "width": 1845,
+   "height": 1904,
+   "bands": 1,
+   "dtype": "float32",
+   "nodata": null,
+   "bounds": [
+    557817,
+    2293807,
+    613167,
+    2350927
+   ],
+   "descriptions": [],
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.1553
+  }
+ ]
+}
