@@ -1,0 +1,6 @@
+﻿# Junction to OneDrive research folder (not tracked)
+Research/
+
+# LaTeX build artefacts
+report/
+references/
