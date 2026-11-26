@@ -5,8 +5,6 @@ Research/
 report/
 references/
 
-# Data inventory outputs (local only)
-inventory/
 
 # Python
 __pycache__/
