@@ -9,9 +9,9 @@ File names: `<group>/<ID>_<name>[_<city>][_<weighting>]`, city = `hanoi` | `hcmc
 
 Configurations: 0 = UCPs only; 1 = S2 single date + S1 + UCPs; 2 = S2 median + IQR + S1 + UCPs; 3 = PRISMA + S1 + UCPs; 4 = AlphaEarth + UCPs; 5 = TESSERA + UCPs. Accuracy = pooled out-of-fold predictions of a nested spatial cross-validation (2 km blocks, 5 folds); 95 % CIs from a 1,000-replicate block bootstrap, paired between configurations.
 
-Manuscript sections refer to `AG_manuscript/main.tex`: 3.2 Datasets, 3.3 Reference polygons, 4.1 Training-sample generation, 4.2 Predictor extraction, 4.4 Raster prediction, 4.5 Accuracy assessment, 4.6 Drop-factor analysis; Section 5 (results) is being revised.
+Manuscript sections: 3.2 Datasets, 3.3 Reference polygons, 4.1 Training-sample generation, 4.2 Predictor extraction, 4.4 Raster prediction, 4.5 Accuracy assessment, 4.6 Drop-factor analysis; Section 5 (results) is being revised.
 
-To regenerate (after pipeline steps 01–11 for both cities and analyses a1–a12): `python scripts/12_tables.py`; add `--check` to compare the tables with `report/Results_Summary` and the manuscript ([CHECK.md](CHECK.md)).
+To regenerate (after pipeline steps 01–11 for both cities and analyses a1–a12): `python scripts/12_tables.py`.
 
 ## Input data (`data/`)
 

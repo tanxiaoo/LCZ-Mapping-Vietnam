@@ -1,6 +1,6 @@
 # Added reference polygons
 
-New polygons for under-represented classes (doc/plan.md): Hanoi +8 LCZ 4; HCMC +12 (E +5 away from the
+New polygons for under-represented classes: Hanoi +8 LCZ 4; HCMC +12 (E +5 away from the
 airport, 4 +2, 9 +2, B +2, G +1). Put one GeoPackage per city here (`hanoi/*.gpkg`, `hcmc/*.gpkg`, EPSG:32648,
 field `LCZ` coded like the originals: 1-10, 101-107 = A-G).
 

@@ -4,7 +4,7 @@ analyses (analysis/a1-a12); no number is typed by hand. CSV = exact values (full
 MD = the same table rounded as in the paper, for reading on GitHub.
 
 --check also compares the tables with report/Results_Summary (its LaTeX tables and the numbers in its results text)
-and with the numbers quoted in chapters 3-4 of AG_manuscript/main.tex, and writes tables/CHECK.md.
+and with the numbers quoted in chapters 3-4 of AG_manuscript/main.tex, and writes results/tables_check.md (local: those files are not in the repo).
 Run after steps 01-11 and analyses a1-a12 (both cities).
 Usage (repo root):  python scripts/12_tables.py [--check]"""
 import argparse
@@ -475,12 +475,11 @@ def readme():
              "Configurations: " + "; ".join(f"{k} = {CONFIG_NAMES[k]}" for k in CONFIGS) + ". Accuracy = pooled "
              "out-of-fold predictions of a nested spatial cross-validation (2 km blocks, 5 folds); 95 % CIs from a "
              "1,000-replicate block bootstrap, paired between configurations.", "",
-             "Manuscript sections refer to `AG_manuscript/main.tex`: 3.2 Datasets, 3.3 Reference polygons, "
-             "4.1 Training-sample generation, 4.2 Predictor extraction, 4.4 Raster prediction, 4.5 Accuracy "
-             "assessment, 4.6 Drop-factor analysis; Section 5 (results) is being revised.", "",
+             "Manuscript sections: 3.2 Datasets, 3.3 Reference polygons, 4.1 Training-sample generation, "
+             "4.2 Predictor extraction, 4.4 Raster prediction, 4.5 Accuracy assessment, 4.6 Drop-factor analysis; "
+             "Section 5 (results) is being revised.", "",
              "To regenerate (after pipeline steps 01–11 for both cities and analyses a1–a12): "
-             "`python scripts/12_tables.py`; add `--check` to compare the tables with `report/Results_Summary` and the "
-             "manuscript ([CHECK.md](CHECK.md)).", ""]
+             "`python scripts/12_tables.py`.", ""]
     for g, gt in GROUP_DIRS.items():
         lines += [f"## {gt} (`{g}/`)", "", "| ID | Table | Files | Made by (script → input) | Manuscript |",
                   "|---|---|---|---|---|"]
@@ -1174,7 +1173,7 @@ def check():
     n3, n4 = check_manuscript(rep)
     rep[3:3] = [f"Summary: {n1} report table(s) with a mismatch; {n2} of {n2all} statements of the report text "
                 f"mismatch; {n3} manuscript mismatch(es); {n4} manuscript item(s) not verifiable or to check.", ""]
-    (OUT / "CHECK.md").write_text("\n".join(rep) + "\n", encoding="utf-8")
+    (RES / "tables_check.md").write_text("\n".join(rep) + "\n", encoding="utf-8")
     print(rep[3])
 
 
@@ -1182,7 +1181,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="also compare with Results_Summary and the manuscript")
     args = ap.parse_args()
-    for old in list(OUT.glob("*/*.csv")) + list(OUT.glob("*/*.md")):
+    for old in list(OUT.glob("*/*.csv")) + list(OUT.glob("*/*.md")) + list(OUT.glob("CHECK.md")):
         old.unlink()
     data_tables()
     reference_tables()
