@@ -1,0 +1,7 @@
+quantity,hanoi,hcmc
+reference pixels (polygons rasterised on the 30 m grid),29899,43377
+removed by the common valid mask,853,267
+"kept (valid, used for testing)",29046,43110
+training sample (≤ 50 per polygon),10673,10284
+non-empty 2 km blocks,145,136
+outer folds,5,5

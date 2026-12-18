@@ -1,0 +1,82 @@
+# Hanoi: every path, date and setting used by the scripts (scripts read only this file).
+city: hanoi
+crs: EPSG:32648
+aoi_trim_px: 3                   # 90 m border cut from the PRISMA scene (dark edge pixels)
+seed: 42
+
+dates:
+  prisma: "2025-11-13"
+  s2_single: "2025-11-13"
+  year: 2025
+s2_tiles: [T48QWJ, T48QXJ]        # mosaicked for the single date
+s1_orbit: 128                    # relative orbit, ascending
+
+paths:
+  raw: data/raw/hanoi
+  processed: data/processed/hanoi
+  results: results/hanoi
+  grid_tif: data/raw/hanoi/prisma/PR_20251113_30m.tif        # defines the 30 m grid and the AOI
+  prisma_tif: data/raw/hanoi/prisma/PR_20251113_30m.tif      # features: Research cube, co-registered with GeFolki to the same-day S2 (2025-11-13)
+  prisma_he5: data/raw/hanoi/prisma/PRS_L2D_STD_20251113034218_20251113034222_0001.he5
+  polygons:
+    - reference/original/hanoi/training_set_20251113.gpkg
+    - reference/original/hanoi/testing_set_20251113.gpkg
+  added: reference/added/hanoi
+  gba: data/raw/hanoi/ucp/Building_Heights_3m_AV.tif
+  tch: data/raw/hanoi/ucp/Canopy_Height_10m_Hanoi.tif
+  worldcover: data/raw/hanoi/ucp/ESA_WorldCover_10m.tif
+  svf: data/raw/hanoi/ucp/Sky_View_Factor_20m_S.tif
+  gee: data/raw/hanoi/gee
+  tessera: data/raw/hanoi/tessera
+  boundary: data/raw/hanoi/boundary/hanoi_osm.gpkg      # city outline on the maps (scripts/00_map_layers.py)
+  basemap: data/raw/hanoi/basemap/hanoi_osm_z11.tif     # OSM Standard tiles, local copy
+osm_relation: 1903516             # OSM city relation, taken as it was on the PRISMA date
+
+# Files copied from Research/ by scripts/00_fetch.ps1, one at a time (src relative to Research/).
+fetch:
+  - {src: PRISMA_S2_Processing_Hanoi/PRISMA_outputs/coregistered/PR_20251113_30m.tif, dst: data/raw/hanoi/prisma/PR_20251113_30m.tif}
+  - {src: Project_Outputs/data_paper_RemoteSensing/Hanoi/training_samples/training_set_20251113.gpkg, dst: reference/original/hanoi/training_set_20251113.gpkg}
+  - {src: Project_Outputs/data_paper_RemoteSensing/Hanoi/training_samples/testing_set_20251113.gpkg, dst: reference/original/hanoi/testing_set_20251113.gpkg}
+  - {src: LCZ_UCP_Data/Hanoi/Raw_UCPs/Building_Height_GBA/Building_Heights_3m_AV.tif, dst: data/raw/hanoi/ucp/Building_Heights_3m_AV.tif}
+  - {src: LCZ_UCP_Data/Hanoi/Raw_UCPs/Canopy_Height_Hanoi/Canopy_Height_10m_Hanoi.tif, dst: data/raw/hanoi/ucp/Canopy_Height_10m_Hanoi.tif}
+  - {src: LCZ_UCP_Data/Hanoi/Raw_UCPs/ESA_Land_Cover_2021/ESA_WorldCover_10m.tif, dst: data/raw/hanoi/ucp/ESA_WorldCover_10m.tif}
+  - {src: PRISMA_S2_Processing_Hanoi/layers/UCPs_S/20m/Sky_View_Factor_20m_S.tif, dst: data/raw/hanoi/ucp/Sky_View_Factor_20m_S.tif}
+  # co-registration code (GeFolki + notebook), for scripts/00_coreg_prisma.py and its documentation
+  - {src: PRISMA_S2_Processing_Hanoi/2 - PRISMA_S2_coregistration.ipynb, dst: data/raw/hanoi/coreg_src/2 - PRISMA_S2_coregistration.ipynb}
+
+ucp:
+  tch_nodata: 255                # Hanoi canopy height: 255 = nodata
+  isf_code: 50                   # WorldCover v200 built-up
+
+s2:
+  bands: [B2, B3, B4, B5, B6, B7, B8A, B11, B12]
+  cs_threshold: 0.60             # Cloud Score+ cs
+  min_obs: 5                     # composite pixel reliable with >= 5 valid obs (flag only)
+
+prisma:
+  remove_nm: [[1349.79, 1459.32], [1803.59, 2044.68], [2449.14, 2497.12]]   # plus empty bands
+  regions:                       # PCA regions by wavelength (nm), [lo, hi)
+    VIS: [400, 700]
+    NIR: [700, 1000]
+    SWIR1: [1000, 1800]
+    SWIR2: [2045, 2445]
+  pca_variance: 0.99
+
+reference:
+  class_field: LCZ               # 1-10 and 101-107 (= A-G) in the gpkgs
+  n_original: 261                # 182 training + 79 testing
+  cloud_polygons: []
+
+cv:
+  block_m: 2000
+  outer_folds: 5
+  fold_search_seeds: 500
+  px_per_polygon: 50
+  bootstrap: 1000
+
+rf:
+  n_estimators: 500
+  class_weight: balanced
+  grid:
+    max_features: [sqrt, 0.33, 0.5]
+    min_samples_leaf: [1, 5, 10]

@@ -1,0 +1,99 @@
+# Ho Chi Minh City: every path, date and setting used by the scripts (scripts read only this file).
+city: hcmc
+crs: EPSG:32648
+aoi_trim_px: 3                   # 90 m border cut from the PRISMA scene (dark edge pixels)
+seed: 42
+
+dates:
+  prisma: "2025-03-19"
+  s2_single: "2025-01-31"        # 47 days before PRISMA (limitation)
+  year: 2025
+s2_tiles: [T48PXS, T48PXT]        # mosaicked for the single date
+s1_orbit: 128                    # relative orbit, ascending
+
+paths:
+  raw: data/raw/hcmc
+  processed: data/processed/hcmc
+  results: results/hcmc
+  grid_tif: data/raw/hcmc/prisma/PR_20250319_30m.tif         # Research cube (co-registered to S2 2024-04-16): defines the 30 m grid and the AOI only
+  prisma_tif: data/raw/hcmc/prisma/PR_20250319_30m_coreg20250131.tif   # features: re-co-registered to S2 2025-01-31 (scripts/00_coreg_prisma.py)
+  prisma_he5: data/raw/hcmc/prisma/PRS_L2D_STD_20250319032507_20250319032511_0001.he5
+  polygons:
+    - reference/original/hcmc/training_set_20250319.gpkg
+    - reference/original/hcmc/testing_set_20250319.gpkg
+  added: reference/added/hcmc
+  gba: data/raw/hcmc/ucp/gba_bh_3m.tif
+  tch: data/raw/hcmc/ucp/Canopy_Height_10m_HCMC.tif
+  worldcover: data/raw/hcmc/ucp/ESA_WorldCover_10m.tif
+  svf: data/raw/hcmc/ucp/Sky_View_Factor_20m_S.tif
+  gee: data/raw/hcmc/gee
+  tessera: data/raw/hcmc/tessera
+  boundary: data/raw/hcmc/boundary/hcmc_osm.gpkg      # city outline on the maps (scripts/00_map_layers.py)
+  basemap: data/raw/hcmc/basemap/hcmc_osm_z11.tif     # OSM Standard tiles, local copy
+osm_relation: 1973756             # OSM city relation, taken as it was on the PRISMA date
+
+# Files copied from Research/ by scripts/00_fetch.ps1, one at a time (src relative to Research/).
+fetch:
+  - {src: PRISMA_S2_Processing_HCMC/PRISMA_outputs/coregistered/PR_20250319_30m.tif, dst: data/raw/hcmc/prisma/PR_20250319_30m.tif}
+  - {src: Project_Outputs/data_paper_RemoteSensing/HCMC/training_samples/training_set_20250319.gpkg, dst: reference/original/hcmc/training_set_20250319.gpkg}
+  - {src: Project_Outputs/data_paper_RemoteSensing/HCMC/training_samples/testing_set_20250319.gpkg, dst: reference/original/hcmc/testing_set_20250319.gpkg}
+  - {src: LCZ_UCP_Data/HCMC/Raw_UCPs/Building_Height_GBA/gba_bh_3m.tif, dst: data/raw/hcmc/ucp/gba_bh_3m.tif}
+  - {src: LCZ_UCP_Data/HCMC/Raw_UCPs/Canopy Height/Canopy_Height_10m_HCMC.tif, dst: data/raw/hcmc/ucp/Canopy_Height_10m_HCMC.tif}
+  - {src: LCZ_UCP_Data/HCMC/Raw_UCPs/ESA_Land_cover_2021/ESA_WorldCover_10m (1).tif, dst: data/raw/hcmc/ucp/ESA_WorldCover_10m.tif}
+  - {src: PRISMA_S2_Processing_HCMC/layers/UCPs_S/20m/Sky_View_Factor_20m_S.tif, dst: data/raw/hcmc/ucp/Sky_View_Factor_20m_S.tif}
+  # co-registration code (GeFolki + notebook), for scripts/00_coreg_prisma.py and its documentation
+  - {src: PRISMA_S2_Processing_HCMC/2 - PRISMA_S2_coregistration_hcmc.ipynb, dst: data/raw/hcmc/coreg_src/2 - PRISMA_S2_coregistration_hcmc.ipynb}
+  - {src: PRISMA_S2_Processing_HCMC/python/adapthist.py, dst: data/raw/hcmc/coreg_src/adapthist.py}
+  - {src: PRISMA_S2_Processing_HCMC/python/algorithm.py, dst: data/raw/hcmc/coreg_src/algorithm.py}
+  - {src: PRISMA_S2_Processing_HCMC/python/folki.py, dst: data/raw/hcmc/coreg_src/folki.py}
+  - {src: PRISMA_S2_Processing_HCMC/python/main.py, dst: data/raw/hcmc/coreg_src/main.py}
+  - {src: PRISMA_S2_Processing_HCMC/python/mining.py, dst: data/raw/hcmc/coreg_src/mining.py}
+  - {src: PRISMA_S2_Processing_HCMC/python/primitive.py, dst: data/raw/hcmc/coreg_src/primitive.py}
+  - {src: PRISMA_S2_Processing_HCMC/python/pyramid.py, dst: data/raw/hcmc/coreg_src/pyramid.py}
+  - {src: PRISMA_S2_Processing_HCMC/python/rank.py, dst: data/raw/hcmc/coreg_src/rank.py}
+  - {src: PRISMA_S2_Processing_HCMC/python/tools.py, dst: data/raw/hcmc/coreg_src/tools.py}
+  - {src: PRISMA_S2_Processing_HCMC/S2_outputs/March/S2_20240416_30m_clip.tif, dst: data/raw/hcmc/coreg_src/S2_20240416_30m_clip.tif}   # old reference, only to validate the port
+
+coreg:                           # scripts/00_coreg_prisma.py: GeFolki as in the original notebooks (src/coreg.py)
+  band_nm: 665                   # PRISMA band nearest 665 nm (664.89) vs S2 B4
+  efolki: {iteration: 4, radius: [100, 100], rank: 4, levels: 5}
+  validate_ref: coreg_src/S2_20240416_30m_clip.tif   # old reference (relative to paths.raw), for --validate only
+
+ucp:
+  tch_nodata: null               # no nodata code recorded for HCMC canopy height
+  isf_code: 50                   # WorldCover v200 built-up
+
+s2:
+  bands: [B2, B3, B4, B5, B6, B7, B8A, B11, B12]
+  cs_threshold: 0.60             # Cloud Score+ cs
+  min_obs: 5                     # composite pixel reliable with >= 5 valid obs (flag only)
+
+prisma:
+  remove_nm: [[1349.79, 1459.32], [1803.59, 2044.68], [2449.14, 2497.12]]   # plus empty bands
+  regions:                       # PCA regions by wavelength (nm), [lo, hi)
+    VIS: [400, 700]
+    NIR: [700, 1000]
+    SWIR1: [1000, 1800]
+    SWIR2: [2045, 2445]
+  pca_variance: 0.99
+
+reference:
+  class_field: LCZ               # 1-10 and 101-107 (= A-G) in the gpkgs
+  n_original: 195                # 135 training + 60 testing
+  cloud_check: true               # table of every water polygon: PRISMA brightness, S2 CS+ masked share
+  cloud_polygons: []             # 'file:fid' of polygons to threshold in PRISMA (only if clouds are in PRISMA)
+  cloud_vis_threshold: null      # PRISMA VIS reflectance; set only if the clouds are in PRISMA
+
+cv:
+  block_m: 2000
+  outer_folds: 5
+  fold_search_seeds: 500
+  px_per_polygon: 50
+  bootstrap: 1000
+
+rf:
+  n_estimators: 500
+  class_weight: balanced
+  grid:
+    max_features: [sqrt, 0.33, 0.5]
+    min_samples_leaf: [1, 5, 10]

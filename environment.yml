@@ -1,0 +1,28 @@
+# Pinned versions the pipeline was run with (Python 3.11.4, pip wheels).
+# conda env create -f environment.yml   or   pip install <the pip list below>
+name: lcz-vietnam
+channels: [conda-forge]
+dependencies:
+  - python=3.11.4
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - pandas==2.2.2
+      - rasterio==1.4.4
+      - geopandas==1.0.1
+      - shapely==2.0.2
+      - pyproj==3.6.1
+      - pyogrio==0.10.0
+      - scipy==1.17.1
+      - scikit-learn==1.7.0
+      - h5py==3.14.0
+      - PyYAML==6.0.1
+      - matplotlib==3.8.4
+      - requests==2.28.1
+      - pillow==10.3.0
+      - tabulate==0.10.0
+      - pyarrow==21.0.0
+      - earthengine-api==1.7.34          # gee/export.py only
+# TESSERA download only (scripts/00_tessera.py), in a separate venv (zarr 3 needs numpy 2):
+#   python -m venv .venv-tessera
+#   .venv-tessera\Scripts\python -m pip install zarr==3.1.6 fsspec aiohttp rasterio==1.4.4

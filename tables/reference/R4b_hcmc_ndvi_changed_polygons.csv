@@ -1,0 +1,14 @@
+pid,lcz_label,source,s2_0131_ndvi,s2_0228_gee_ndvi,prisma_0319_ndvi,d_prisma_s2_adj
+120,D Low plants,original,0.8257,0.8023,0.6598,-0.2525
+119,D Low plants,original,0.811,0.8018,0.6689,-0.2287
+37,F Bare soil or sand,original,0.8818,0.5476,0.3674,-0.601
+122,F Bare soil or sand,original,0.8803,0.8318,0.4047,-0.5623
+145,F Bare soil or sand,original,0.8521,0.6837,0.4128,-0.5259
+87,F Bare soil or sand,original,0.8299,0.6931,0.4196,-0.4969
+142,F Bare soil or sand,original,0.8046,0.5888,0.4172,-0.474
+143,F Bare soil or sand,original,0.8,0.7359,0.4754,-0.4112
+206,G Water,added,-0.1099,-0.024,0.2045,0.2284
+74,G Water,original,0.2015,,0.5582,0.2706
+106,G Water,original,-0.1241,-0.0887,0.2486,0.2867
+173,G Water,original,0.2493,,0.6743,0.3389
+67,G Water,original,0.1402,,0.7726,0.5464

@@ -1,0 +1,12 @@
+lcz,lcz_label,polygons,median_m,min_m,polygons_lt_100m,polygons_lt_500m,pct_lt_500m
+3,3 Compact low-rise,60,1741,518,0,0,0.0
+4,4 Open high-rise,13,3505,2357,0,0,0.0
+5,5 Open mid-rise,19,1947,451,0,2,10.526315789473685
+6,6 Open low-rise,15,2391,494,0,2,13.333333333333334
+8,8 Large low-rise,22,3457,801,0,0,0.0
+B,B Scattered trees,23,2139,297,0,2,8.695652173913043
+D,D Low plants,15,4418,1500,0,0,0.0
+E,E Bare rock or paved,64,1165,177,0,12,18.75
+F,F Bare soil or sand,17,2113,75,2,2,11.764705882352942
+G,G Water,20,1896,808,0,0,0.0
+All,All,268,1893,75,2,20,7.462686567164179

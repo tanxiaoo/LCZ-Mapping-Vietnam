@@ -1,14 +1,22 @@
 # Junction to OneDrive research folder (not tracked)
 Research/
 
-# LaTeX report and references (local only)
+# Local only: LaTeX report, root references, data, manuscript
 report/
-references/
+/references/
+data/
+RS__manuscript/
+AG_manuscript/
+
+# Local only: project notes and all results (pipeline outputs, one-off analyses, figures)
+doc/
+results/
 
 # Python
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.venv*/
 
 # Large / raw geodata (keep on OneDrive, not in git)
 *.tif
@@ -17,6 +25,8 @@ __pycache__/
 *.SAFE/
 *.zip
 *.rar
+*.npy
+*.parquet
 
 # OS / editor
 .DS_Store
